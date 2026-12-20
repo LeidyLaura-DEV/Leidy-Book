@@ -8,9 +8,11 @@ Este módulo registra la relación de la persona con los libros, el progreso y l
 
 ## 2. Libro, ficha y archivo
 
-El libro representa la obra y conserva la información asociada. La ficha es un espacio de recopilación y presentación de esa información, no su propietaria exclusiva. El archivo digital es el documento concreto importado, inicialmente PDF o EPUB.
+El libro representa la obra y conserva la información asociada. La ficha de recopilación es un documento persistente que presenta y organiza información del libro, pero no es su propietaria exclusiva. El archivo digital es cada documento concreto importado, inicialmente PDF o EPUB.
 
-La información del libro puede existir aunque el archivo PDF o EPUB no esté en el dispositivo. Eliminar el archivo no elimina la información del libro. Eliminar la ficha tampoco elimina la información que permanece asociada al libro; la ficha puede volver a generarse a partir de esos datos.
+Un libro puede tener varios archivos. La persona decide si distintas ediciones se agrupan bajo un mismo libro o se registran como libros independientes. Cuando se registran por separado, sus experiencias de lectura, frases, resaltados, marcadores y valoraciones no se comparten automáticamente.
+
+La información del libro puede existir aunque no haya archivos PDF o EPUB disponibles. Eliminar un archivo no elimina la información del libro ni los demás archivos. Eliminar la ficha tampoco elimina la información asociada al libro. Se puede crear una ficha nueva a partir de esos datos, pero no se recuperan las personalizaciones propias de la ficha eliminada.
 
 La procedencia podrá indicar libro físico, Wattpad, PDF, EPUB u otra plataforma. No debe confundirse procedencia con formato de archivo.
 
@@ -24,7 +26,19 @@ La procedencia podrá indicar libro físico, Wattpad, PDF, EPUB u otra plataform
 | Abandonado | Se decidió no continuar por el momento; se conservan los datos para una posible reanudación. |
 | Leído | Lectura terminada tras confirmación de la persona. |
 
-Pasar un libro a En pausa o Abandonado no debe borrar progreso ni fechas.
+Pasar una experiencia de lectura a En pausa o Abandonado no debe borrar progreso ni fechas.
+
+### 3.1 Estado general del libro
+
+El estado de cada experiencia de lectura se conserva de forma independiente. El estado general que se muestra en la biblioteca se determina a partir de todos los registros del libro mediante esta prioridad:
+
+1. **Leído:** existe al menos una experiencia terminada.
+2. **Leyendo:** no existe una experiencia terminada y hay al menos una experiencia activa.
+3. **En pausa:** no se cumple ninguna condición anterior y existe al menos una experiencia pausada.
+4. **Abandonado:** existen experiencias y ninguna tiene un estado de prioridad superior.
+5. **Pendiente:** no existe ninguna experiencia de lectura registrada.
+
+Por tanto, el estado general puede diferir del estado de una relectura concreta. Por ejemplo, un libro con una primera lectura terminada y una relectura abandonada conserva el estado general Leído.
 
 ## 4. Inicio del registro y progreso
 
@@ -64,8 +78,8 @@ Las fechas podrán ser exactas o aproximadas, por ejemplo, solo el año cuando n
 
 La información asociada al libro incluirá:
 - Título y autor.
-- Fecha de inicio y fecha de finalización, cuando existan.
-- Calificación de 1 a 10, computable en estadísticas solo cuando el libro esté terminado.
+- Fechas de inicio y finalización de cada experiencia de lectura, cuando existan.
+- Valoración individual de cada experiencia terminada y valoración general calculada como promedio de las valoraciones individuales disponibles.
 - Género predominante y, si se desea, géneros secundarios.
 - Frases destacadas guardadas durante la lectura, editables.
 - Sinopsis existente o introducida/editada manualmente.
@@ -96,7 +110,7 @@ Se contemplan vistas mensuales y anuales, rachas y análisis de preferencias, g�
 | Libros únicos terminados | Cada obra se cuenta una sola vez, aunque tenga varias lecturas. |
 | Relecturas | Se muestran aparte; las incompletas no cuentan como lecturas terminadas. |
 | Rachas | Se puede registrar actividad lectora fuera de la aplicación, por ejemplo leyendo en físico o en Wattpad, para mantener la racha. |
-| Valoración | Solo se incluyen libros terminados en los cálculos de valoración. |
+| Valoración | Cada experiencia terminada puede tener una valoración individual. La valoración general del libro es el promedio de las valoraciones individuales disponibles de experiencias terminadas. |
 | Géneros | Cada libro se cuenta una sola vez; los géneros secundarios no deben multiplicar el conteo. |
 | Duración de lectura | Días naturales transcurridos entre fecha de inicio y fecha de finalización; no equivale al tiempo efectivo leyendo. |
 
@@ -119,10 +133,10 @@ El historial conserva el detalle de los registros; las estadísticas calculan re
 ## 11. Eliminación y papelera
 
 La aplicación distinguirá:
-- Eliminar un archivo digital y conservar la información asociada al libro.
-- Eliminar la ficha de recopilación sin eliminar la información que permanece asociada al libro.
+- Eliminar un archivo digital y conservar la información asociada al libro y los demás archivos.
+- Eliminar la ficha persistente sin eliminar la información que permanece asociada al libro.
 
-Las frases, fechas, experiencias de lectura, relecturas y demás información asociada a la obra no deben desaparecer por eliminar la ficha. La ficha podrá volver a generarse. La eliminación de archivo y ficha son operaciones independientes.
+Las frases, fechas, experiencias de lectura, relecturas, resaltados, marcadores y demás información asociada al libro no deben desaparecer por eliminar la ficha. Se podrá crear una ficha nueva a partir de los datos conservados, pero no se recuperarán automáticamente las personalizaciones propias de la ficha eliminada. La eliminación de archivo y ficha son operaciones independientes.
 
 Los elementos enviados a papelera serán recuperables durante 30 días. Los detalles de restauración y expiración se especificarán en los requisitos de datos.
 
