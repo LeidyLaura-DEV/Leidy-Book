@@ -53,12 +53,12 @@ La primera entrega de valor es el MVP de lectura y estadísticas al terminar el 
 | Día | Trabajo previsto |
 |---|---|
 | 1 | **Completado:** aprobar el MVP de lectura y estadísticas; incluir frases destacadas, resaltados personalizados, marcadores y exportación de fichas/estadísticas como imágenes. Excluir notas vinculadas a fragmentos, TTS, animaciones configurables, escritura y publicaciones del MVP. Aclarar independencia entre libro, ficha de recopilación y archivo; aprobar reglas estadísticas iniciales; separar estadísticas e historial. Actualizar documentación y decisiones pendientes. |
-| 2 | Precisar reglas de lectura: progreso, página leída, saltos, reanudación, PDF, EPUB y marcadores. Registrar lo que dependa de pruebas técnicas. |
+| 2 | **Completado:** aprobar páginas lógicas estables; definir página leída, saltos, retrocesos, última página, umbral de cinco páginas, rechazo y nueva pregunta tras diez páginas adicionales, conservación del progreso, pausa, abandono y relecturas. Se decide no contabilizar sesiones ni tiempo efectivo en el MVP. Mantener pendiente la validación técnica de paginación EPUB y compatibilidad por formato. |
 | 3 | Precisar el modelo conceptual: ficha, archivo, procedencia, evento de lectura, primera lectura, relectura y fechas exactas o aproximadas. |
 | 4 | Cerrar reglas funcionales de eliminación de archivo y ficha, relaciones de datos, papelera, restauración, respaldo y privacidad. |
 | 5 | Elaborar criterios de aceptación del MVP, flujos principales y mapa inicial de navegación. Actualizar decisiones pendientes y referencias cruzadas. |
 
-**Entregables:** especificación del MVP revisada, criterios de aceptación, flujos principales y decisiones pendientes priorizadas. El Día 1 deja aprobado el alcance funcional inicial y actualizado en la documentación; los días restantes completarán reglas y criterios de aceptación.
+**Entregables:** especificación del MVP revisada, criterios de aceptación, flujos principales y decisiones pendientes priorizadas. Los Días 1 y 2 están completados y documentados; los días restantes completarán reglas y criterios de aceptación. El Día 1 deja aprobado el alcance funcional inicial y actualizado en la documentación; los días restantes completarán reglas y criterios de aceptación.
 
 **Criterio de salida:** no quedan contradicciones críticas en los flujos de importar, leer, registrar, consultar, eliminar y recuperar información. Las cuestiones que necesiten evidencia técnica permanecen explícitamente abiertas.
 
