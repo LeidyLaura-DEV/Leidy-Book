@@ -16,6 +16,7 @@ Esta carpeta contiene la documentación de producto y funcional del proyecto. Le
 | [Navegación y lenguaje visual](ux/navigation-and-visual-language.md) | Navegación, temas y metáfora lunar. |
 | [Conceptos y relaciones de datos](architecture/product-data-concepts.md) | Conceptos del dominio sin imponer tecnología. |
 | [Hoja de ruta](roadmap.md) | Etapas y prioridades. |
+| [Plan de desarrollo por Sprints](development/sprint-plan.md) | Backlog diario, estimaciones, criterios de finalización y gestión en GitHub. |
 | [Decisiones pendientes](open-decisions.md) | Preguntas aún no resueltas. |
 
 ## Estados de definición
