@@ -1,0 +1,1 @@
+docs: document product data concepts
