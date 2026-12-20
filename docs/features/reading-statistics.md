@@ -26,18 +26,30 @@ La procedencia podrá indicar libro físico, Wattpad, PDF, EPUB u otra plataform
 
 Pasar un libro a En pausa o Abandonado no debe borrar progreso ni fechas.
 
-## 4. Inicio del registro
+## 4. Inicio del registro y progreso
 
-La regla acordada para evitar registros falsos por pasar páginas rápidamente es:
+### 4.1 Umbral de inicio
 
-1. La persona abre un libro y comienza a leer.
-2. Al alcanzar cinco páginas leídas, la aplicación pregunta si desea iniciar el registro.
-3. El registro comienza solo después de la confirmación.
+1. Al completar cinco páginas leídas, la aplicación pregunta si se desea iniciar el registro.
+2. El registro comienza solo después de la confirmación. Si se acepta, las cinco páginas iniciales se incorporan al progreso.
+3. Si se rechaza, la aplicación conserva temporalmente el recorrido y vuelve a preguntar después de diez páginas adicionales desde la última pregunta. También se permite iniciar el registro manualmente.
+4. La conservación temporal del recorrido previo a la confirmación deberá resolverse durante el diseño técnico.
 
-La aplicación no debe asumir que hojear páginas equivale a leerlas.
+### 4.2 Páginas lógicas estables
 
-**Pendiente:** definir con precisión qué se considera una página leída en cada formato y cómo se comporta la regla con saltos, reanudaciones y sesiones separadas. Para EPUB también debe investigarse la paginación lógica estable solicitada.
+Las páginas lógicas estables son la referencia principal del progreso. En PDF se utiliza la paginación propia del documento. En EPUB se aprovechan referencias originales cuando existan; cuando no existan, se investigará una paginación virtual estable e independiente del tamaño de letra. La solución virtual debe validarse técnicamente y no presentarse como paginación original.
 
+### 4.3 Criterio de página leída
+
+Una página se considera leída cuando se llega a su final y se avanza a la siguiente. Saltar directamente a otra página no contabiliza automáticamente las páginas intermedias. Retroceder y releer una página no incrementa el número de páginas únicas dentro del mismo registro.
+
+La última página constituye una excepción: se contabiliza como leída cuando la persona llega al final y confirma que terminó el libro. Llegar al final técnico sin confirmación no marca la lectura como terminada.
+
+### 4.4 Conservación, pausa y abandono
+
+La posición y el progreso se conservan automáticamente. Pausar o abandonar no elimina el progreso ni el historial. Al regresar a un libro abandonado, se puede continuar el registro anterior o iniciar una relectura independiente. Cada registro de lectura conserva su propio progreso.
+
+No se contabilizan sesiones ni tiempo efectivo de lectura en el MVP. La duración de lectura para las estadísticas sigue definida como los días naturales entre la fecha de inicio y la fecha de finalización.
 ## 5. Finalización
 
 Al alcanzar el final del libro, la aplicación pregunta si la persona terminó. El estado Leído requiere confirmación explícita. Llegar al final técnico del archivo no debe cerrar la lectura automáticamente.
