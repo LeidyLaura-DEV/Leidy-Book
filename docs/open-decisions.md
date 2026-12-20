@@ -12,10 +12,12 @@ Este documento reúne cuestiones que todavía no tienen una respuesta aprobada. 
 
 - **DEC-04 — Página leída:** definir cómo se contabiliza una página en PDF y EPUB, especialmente tras saltos, cambios de tamaño de letra o reanudaciones.
 - **DEC-05 — Paginación EPUB:** investigar cómo conservar una paginación lógica estable independiente del tamaño de letra, tomando UB Reader como referencia. Evaluar el uso de referencias originales cuando el EPUB las incluya y alternativas de paginación virtual cuando no las incluya.
-- **DEC-06 — Archivos y ediciones:** decidir si una obra puede asociar varios archivos o ediciones.
+- **DEC-06 — Archivos y ediciones:** **cerrada funcionalmente** en Sprint 0, Día 3. Un libro admite varios archivos; la persona decide si agrupa distintas ediciones o las registra como libros independientes. Las ediciones separadas mantienen independientes sus datos y elementos asociados.
 - **DEC-07 — Compatibilidad:** establecer variantes de PDF/EPUB y casos de prueba que se soportarán.
 
-## 3. Estadísticas e historial\n\n- **DEC-29 — Seguimiento de progreso:** **cerrada funcionalmente** en Sprint 0, Día 2. Se aprueba el umbral inicial de cinco páginas; si se rechaza el registro, se vuelve a preguntar tras diez páginas adicionales y se permite inicio manual. Se conserva automáticamente el progreso; pausar/abandonar no elimina progreso ni historial; al regresar se puede continuar o iniciar una relectura independiente. No se contabilizan sesiones ni tiempo efectivo en el MVP.
+## 3. Estadísticas e historial
+
+- **DEC-30 — Modelo conceptual de libro y lectura:** **cerrada funcionalmente** en Sprint 0, Día 3. Se aprueban registros de lectura independientes, estado general calculado por prioridad (Leído > Leyendo > En pausa > Abandonado; Pendiente si no hay registros), ficha persistente regenerable sin recuperar personalizaciones eliminadas, y valoración general calculada como promedio de las valoraciones individuales de experiencias terminadas.\n\n- **DEC-29 — Seguimiento de progreso:** **cerrada funcionalmente** en Sprint 0, Día 2. Se aprueba el umbral inicial de cinco páginas; si se rechaza el registro, se vuelve a preguntar tras diez páginas adicionales y se permite inicio manual. Se conserva automáticamente el progreso; pausar/abandonar no elimina progreso ni historial; al regresar se puede continuar o iniciar una relectura independiente. No se contabilizan sesiones ni tiempo efectivo en el MVP.
 
 Las reglas semánticas principales ya están aprobadas y se encuentran en `docs/features/reading-statistics.md`. Quedan por precisar:
 
