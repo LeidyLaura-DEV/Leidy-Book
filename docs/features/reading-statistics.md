@@ -138,8 +138,20 @@ La aplicación distinguirá:
 
 Las frases, fechas, experiencias de lectura, relecturas, resaltados, marcadores y demás información asociada al libro no deben desaparecer por eliminar la ficha. Se podrá crear una ficha nueva a partir de los datos conservados, pero no se recuperarán automáticamente las personalizaciones propias de la ficha eliminada. La eliminación de archivo y ficha son operaciones independientes.
 
-Los elementos enviados a papelera serán recuperables durante 30 días. Los detalles de restauración y expiración se especificarán en los requisitos de datos.
+Los elementos enviados a la papelera única serán recuperables durante 30 días naturales desde su eliminación. Se permite el vaciado manual. Los elementos eliminados continúan incluidos en estadísticas e historial, aunque deben distinguirse visualmente de los elementos activos de la biblioteca.
 
-## 12. Exportación
+Al eliminar un libro completo, se envían a la papelera el libro y los elementos asociados: archivos digitales, fichas, registros de lectura, frases, resaltados, marcadores, valoraciones e información histórica. Al restaurarlo, se recupera el conjunto que estaba asociado en el momento de la eliminación; los elementos que ya estaban individualmente en la papelera permanecen allí. Si se detecta un conflicto durante la restauración, se informa a la persona y se permite revisar el caso antes de completarla, sin reemplazos automáticos.
+
+Eliminar un archivo o una ficha de forma individual no elimina el libro ni los demás datos asociados. Las personalizaciones de una ficha se conservan mientras esta permanezca en la papelera.
+
+## 12. Copias de seguridad
+
+Se aprueban copias manuales y automáticas, guardadas localmente y protegidas mediante un mecanismo reforzado que se definirá en la etapa técnica. La frecuencia de las copias automáticas será configurable; las opciones y el comportamiento ante una ejecución no realizada quedan pendientes de especificación.
+
+Las copias incluyen los datos de la aplicación: libros y metadatos, fichas y personalizaciones, experiencias de lectura, estadísticas, historial, frases, resaltados, marcadores y valoraciones. No incluyen los archivos PDF/EPUB importados. Por tanto, al restaurar una copia se recupera la información de la aplicación, pero los documentos excluidos deberán importarse nuevamente.
+
+Guardar las copias solo en el dispositivo no protege frente a pérdida, robo o avería de este. La posibilidad de exportarlas a otra ubicación queda pendiente de evaluación.
+
+## 13. Exportación
 
 Las fichas literarias y las estadísticas se podrán exportar como imágenes a la galería y compartir mediante otras aplicaciones. Quedan pendientes los tamaños, las plantillas, los campos opcionales y los formatos de imagen.
