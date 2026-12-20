@@ -40,7 +40,7 @@ Detalles: [Lectura y biblioteca](../features/reading-and-library.md).
 | RF-EST-04 | Usar estados Pendiente, Leyendo, En pausa, Abandonado y Leído. | MVP |
 | RF-EST-05 | Al alcanzar cinco páginas leídas, preguntar si se desea iniciar el registro; iniciarlo solo tras confirmación. Si se rechaza, volver a preguntar tras diez páginas adicionales y permitir inicio manual. | MVP |
 | RF-EST-06 | Al llegar al final, preguntar si se terminó; requerir confirmación para marcar Leído. La última página se contabiliza como leída únicamente cuando se confirma la finalización. | MVP |
-| RF-EST-07 | Incluir en la ficha título, autor, fechas, calificación de 1 a 10, género predominante, frases y sinopsis. | MVP |
+| RF-EST-07 | Presentar en la ficha persistente información del libro, incluidas título, autor, fechas, valoración general, género predominante, frases y sinopsis. | MVP |
 | RF-EST-08 | Permitir editar frases guardadas y sinopsis. | MVP |
 | RF-EST-09 | Registrar fechas históricas exactas o aproximadas. | MVP |
 | RF-EST-10 | Registrar relecturas sin duplicar el total de libros únicos terminados. | MVP |
@@ -62,6 +62,16 @@ Detalles: [Lectura y biblioteca](../features/reading-and-library.md).
 Las reglas anteriores definen el significado de las métricas. Todavía deben especificarse detalles de cálculo de rachas, fechas aproximadas, límites de período y presentación de datos incompletos. En particular, no se deben inventar fechas para completar rachas históricas.
 
 Detalles: [Estadísticas y diario](../features/reading-statistics.md).
+
+## 3.3 Modelo conceptual aprobado en Sprint 0, Día 3
+
+1. Un libro puede tener varios archivos digitales asociados.
+2. La persona decide si distintas ediciones se agrupan bajo un mismo libro o se registran como libros independientes. Si se separan, sus registros de lectura, frases, resaltados, marcadores y valoraciones son independientes.
+3. Cada experiencia de lectura conserva sus propias fechas, procedencia, progreso, estado e historial.
+4. El estado general del libro se determina a partir de sus experiencias de lectura mediante esta prioridad: **Leído > Leyendo > En pausa > Abandonado**. El estado general puede diferir del estado de una relectura concreta. Si no hay experiencias registradas, el estado general será Pendiente.
+5. Frases, resaltados y marcadores se asocian al libro y, cuando sea posible, conservan referencia al archivo y a la ubicación de origen. Eliminar el archivo no elimina estos elementos.
+6. La ficha de recopilación es un documento persistente independiente de los datos del libro. Puede eliminarse y crearse de nuevo a partir de los datos conservados; la nueva ficha no recupera las personalizaciones propias de la ficha eliminada.
+7. Cada experiencia de lectura terminada puede tener una valoración individual. La valoración general del libro se calcula como el promedio de las valoraciones individuales de las experiencias terminadas que tengan valoración.
 
 ## 4. Escritura
 
