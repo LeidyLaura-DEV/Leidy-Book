@@ -111,6 +111,27 @@ Detalles: [Taller de publicaciones](../features/publication-workspace.md).
 | RF-DAT-05 | Distinguir entre eliminar un archivo digital y eliminar la ficha de recopilación. | MVP |
 | RF-DAT-06 | Eliminar un archivo sin eliminar la información asociada al libro. | MVP |
 | RF-DAT-07 | Eliminar la ficha de recopilación sin eliminar la información que permanece asociada al libro. | MVP |
+| RF-DAT-08 | Enviar libros completos, fichas y archivos eliminados a una papelera única, diferenciándolos por tipo y relaciones. | MVP |
+| RF-DAT-09 | Permitir restaurar los elementos de la papelera durante 30 días naturales desde su eliminación y ofrecer vaciado manual. | MVP |
+| RF-DAT-10 | Restaurar un libro junto con el conjunto de elementos que tenía asociados al eliminarse, sin recuperar elementos que ya estaban individualmente en la papelera. | MVP |
+| RF-DAT-11 | Mantener los elementos eliminados incluidos en las estadísticas y el historial. | MVP |
+| RF-DAT-12 | Avisar y permitir revisar los conflictos antes de completar una restauración. | MVP |
+| RF-DAT-13 | Crear copias de seguridad manuales y automáticas, con frecuencia automática configurable. | MVP |
+| RF-DAT-14 | Incluir en las copias los datos de la aplicación y excluir los archivos PDF/EPUB importados. | MVP |
+| RF-DAT-15 | Guardar las copias localmente y aplicar protección reforzada; el mecanismo técnico queda pendiente. | MVP |
+
+### 6.1 Reglas aprobadas de papelera y copias de seguridad
+
+1. Los libros completos, las fichas y los archivos se envían a una papelera única, con tipo y relaciones identificables.
+2. Cada elemento permanece recuperable durante 30 días naturales desde su eliminación. También se permite el vaciado manual.
+3. Eliminar un archivo no elimina el libro, sus otros archivos ni la información asociada. Eliminar una ficha no elimina los datos del libro y conserva sus personalizaciones mientras permanezca en la papelera.
+4. Eliminar un libro completo envía a la papelera el libro y sus archivos, fichas, registros de lectura, frases, resaltados, marcadores, valoraciones e información histórica asociada.
+5. Al restaurar un libro se recupera el conjunto que estaba asociado a él en el momento de su eliminación. Los elementos que ya estaban individualmente en la papelera antes de eliminar el libro permanecen allí.
+6. Los elementos en papelera continúan incluidos en estadísticas e historial. La interfaz debe distinguirlos de los elementos activos de la biblioteca. Restaurarlos no debe duplicar registros ni alterar sus resultados históricos.
+7. Los conflictos detectados durante una restauración deben notificarse y revisarse antes de completarla. No se reemplaza información automáticamente.
+8. Se contemplan copias manuales y automáticas, guardadas localmente, con frecuencia automática configurable y protección reforzada.
+9. Las copias incluyen los datos de la aplicación (libros y metadatos, fichas y personalizaciones, registros, estadísticas, historial, frases, resaltados, marcadores y valoraciones), pero excluyen los archivos PDF/EPUB importados. Tras recuperar una copia, los documentos excluidos deberán importarse de nuevo.
+10. La protección reforzada es un requisito aprobado; el mecanismo técnico aún no está elegido. El almacenamiento local por sí solo no protege frente a pérdida, robo o avería del dispositivo.
 
 ## 7. Navegación y preferencias
 
