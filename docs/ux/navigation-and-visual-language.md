@@ -1,0 +1,1 @@
+docs: document navigation and visual direction
