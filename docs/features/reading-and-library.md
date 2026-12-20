@@ -78,6 +78,23 @@ Se contemplan dos usos del marcador:
 
 La interfaz debe evitar confundir el marcador de posición actual con marcadores personales adicionales.
 
+### 5.1 Reglas aprobadas de progreso
+
+- Las páginas lógicas estables son la referencia principal del progreso. En PDF se utiliza la paginación propia del documento. En EPUB se aprovechan referencias originales cuando existan; si no existen, se investigará una paginación virtual estable, independiente del tamaño de letra.
+- Una página se contabiliza al llegar a su final y avanzar a la siguiente. Saltar a otra página no contabiliza automáticamente las páginas intermedias.
+- Retroceder y volver a leer una página no incrementa las páginas únicas del mismo registro.
+- La posición y el progreso se conservan automáticamente.
+- La última página se contabiliza cuando la persona llega al final y confirma que terminó el libro. Sin confirmación, el libro no pasa a Leído.
+- No se contabilizan sesiones ni tiempo efectivo de lectura en el MVP.
+
+### 5.2 Inicio del registro
+
+Al completar cinco páginas leídas, se pregunta si se desea iniciar el registro. Si se acepta, esas cinco páginas se incorporan al progreso. Si se rechaza, la aplicación conserva temporalmente el recorrido y vuelve a preguntar después de diez páginas adicionales desde la última pregunta. También se permite iniciar el registro manualmente. La conservación temporal del recorrido previo a la confirmación deberá resolverse en el diseño técnico.
+
+### 5.3 Pausa, abandono y relectura
+
+Pausar o abandonar no elimina el progreso ni el historial. Al regresar a un libro abandonado, se puede continuar el registro anterior o iniciar una relectura independiente. Cada relectura mantiene su propio progreso y no duplica el libro en el conteo de obras únicas.
+
 ## 6. OCR y documentos escaneados
 
 El reconocimiento óptico de caracteres (OCR) no forma parte del MVP. Una página que sea solo una imagen no garantiza selección de texto.
