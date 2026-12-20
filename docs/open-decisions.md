@@ -28,9 +28,20 @@ Las reglas semánticas principales ya están aprobadas y se encuentran en `docs/
 
 ## 4. Eliminación y respaldo
 
-- **DEC-12 — Papelera y restauración:** definir el comportamiento de restauración y expiración para archivos y fichas, respetando que son elementos independientes y que la ficha no es propietaria de los datos del libro.
-- **DEC-13 — Copias de seguridad:** definir formato, ubicación, frecuencia, inclusión de archivos y restauración.
-- **DEC-14 — Protección:** definir cifrado, protección de copias y controles de acceso a nivel del dispositivo.
+Las reglas funcionales de papelera y respaldo quedaron **cerradas en Sprint 0, Día 4**:
+
+- Papelera única para libros, fichas y archivos; recuperación durante 30 días naturales y vaciado manual.
+- Restauración de libro en grupo, recuperando los elementos asociados en el momento de eliminación; los elementos previamente enviados individualmente a papelera permanecen allí.
+- Los elementos en papelera siguen incluidos en estadísticas e historial.
+- Los conflictos de restauración requieren aviso y revisión antes de completar la operación.
+- Copias manuales y automáticas, locales, con frecuencia configurable y protección reforzada.
+- Las copias incluyen datos de la aplicación, pero excluyen los archivos PDF/EPUB importados.
+
+Quedan pendientes únicamente detalles de especificación y evaluación técnica:
+
+- **DEC-12 — Conflictos de restauración:** definir criterios y opciones concretas para resolver los conflictos después de la revisión, sin reemplazo automático.
+- **DEC-13 — Copias de seguridad:** definir formato, validación de integridad, comportamiento ante interrupciones y opciones de frecuencia configurable.
+- **DEC-14 — Protección y ubicación:** elegir el mecanismo técnico de protección reforzada y evaluar si las copias podrán exportarse a otra ubicación para proteger frente a pérdida, robo o avería del dispositivo.
 
 ## 5. Escritura y publicaciones (versiones posteriores)
 
