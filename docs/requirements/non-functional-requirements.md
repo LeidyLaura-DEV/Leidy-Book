@@ -1,0 +1,1 @@
+docs: document non-functional requirements
