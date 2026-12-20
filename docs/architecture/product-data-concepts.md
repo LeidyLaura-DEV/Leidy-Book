@@ -65,7 +65,19 @@ Contenido creado para una pieza literaria o publicación social. Puede ser rese�
 - Las relecturas no duplican el conteo de obras únicas terminadas.
 - Estadísticas e historial son secciones independientes que consultan los registros asociados a las obras.
 
-## 4. Eliminación y papelera
+## 4. Eliminación, papelera y restauración
+
+La aplicación distingue entre eliminar un archivo digital, eliminar una ficha de recopilación y eliminar un libro completo. La eliminación de un archivo o ficha es independiente y no elimina el libro ni los demás datos asociados.
+
+Los libros, fichas y archivos eliminados se gestionan en una papelera única, diferenciados por tipo y relaciones. Permanecen recuperables durante 30 días naturales desde la eliminación y también se permite el vaciado manual.
+
+Al eliminar un libro completo se envían a la papelera el libro y sus elementos asociados: archivos, fichas, registros de lectura, frases, resaltados, marcadores, valoraciones e información histórica. La restauración recupera el conjunto asociado al libro en el momento de eliminarlo. Los elementos que ya estaban individualmente en la papelera antes de esa eliminación permanecen allí.
+
+Los elementos en papelera siguen incluidos en estadísticas e historial, aunque deben distinguirse de los elementos activos de la biblioteca. La restauración no debe duplicar registros ni alterar resultados históricos.
+
+Si se detecta un conflicto al restaurar, la aplicación debe avisar y permitir revisar el caso antes de completar la operación. No se reemplaza información automáticamente.
+
+## 5. Reglas de integridad
 
 La aplicación debe distinguir al menos estas operaciones:
 1. Eliminar el archivo digital y conservar la obra y sus datos.
@@ -84,7 +96,13 @@ Los elementos enviados a papelera permanecerán recuperables durante 30 días. L
 - Diferenciar fechas exactas de fechas aproximadas.
 - Evitar estadísticas con precisión que los datos no permiten sostener.
 
-## 6. Pendientes
+## 6. Copias de seguridad
+
+Se aprueban copias manuales y automáticas, guardadas localmente, con frecuencia automática configurable y protección reforzada. El contenido incluye los datos de la aplicación —libros y metadatos, fichas y personalizaciones, registros, estadísticas, historial, frases, resaltados, marcadores y valoraciones— y excluye los archivos PDF/EPUB importados. Los archivos excluidos deberán importarse nuevamente después de recuperar una copia.
+
+El mecanismo técnico de protección queda pendiente. El almacenamiento local por sí solo no protege frente a pérdida, robo o avería del dispositivo; la posibilidad de exportar copias a otra ubicación queda pendiente de evaluación.
+
+## 7. Pendientes
 
 - Reglas de identificación de duplicados y criterios prácticos para decidir si una edición se agrupa o separa.
 - Política detallada de papelera, restauración y expiración de archivos y fichas.
