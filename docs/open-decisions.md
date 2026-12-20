@@ -63,11 +63,14 @@ Quedan pendientes únicamente detalles de especificación y evaluación técnica
 
 ## 8. Tecnología
 
-- **DEC-24 — Lenguaje y framework:** no seleccionados.
-- **DEC-25 — Base de datos:** no seleccionada.
-- **DEC-26 — Arquitectura:** no seleccionada.
-- **DEC-27 — Seguridad y persistencia:** decisiones técnicas pendientes de evaluación.
-- **DEC-28 — Dispositivos objetivo:** definir versiones mínimas de Android y dispositivos de referencia para pruebas.
+- **DEC-24 — Lenguaje y framework:** **cerrada parcialmente** en Sprint 1, Día 1. Se aprueba Kotlin como lenguaje, Android nativo como plataforma y Jetpack Compose como toolkit de interfaz. La decisión y sus límites se documentan en [ADR-001: Stack base Android](architecture/adr-001-android-stack.md).
+- **DEC-25 — Base de datos:** pendiente de evaluación y selección.
+- **DEC-26 — Arquitectura:** pendiente. No se ha aprobado todavía una arquitectura de aplicación, estructura de módulos ni patrón de presentación/dominio/datos.
+- **DEC-27 — Seguridad y persistencia:** pendiente de evaluación técnica. Incluye protección de datos, persistencia local, gestión de claves y estrategia de copias.
+- **DEC-28 — Dispositivos objetivo:** pendiente. Falta definir versiones mínimas de Android y dispositivos de referencia para pruebas.
+- **DEC-31 — Motor PDF:** pendiente de evaluación comparativa y pruebas de concepto; no se ha seleccionado una biblioteca.
+- **DEC-32 — Motor EPUB:** Readium Kotlin es un candidato recomendado para investigar, pero todavía no está seleccionado. Deben validarse navegación, selección, anotaciones, persistencia de posición y paginación.
+- **DEC-33 — Paginación EPUB estable:** pendiente de investigación y prueba. Debe distinguirse entre referencias de página originales presentes en el EPUB y paginación virtual cuando no existan.
 
 ## 9. Priorización de decisiones pendientes
 
