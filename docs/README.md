@@ -15,7 +15,7 @@ Esta carpeta contiene la documentación de producto y funcional del proyecto. Le
 | [Espacio de escritura](features/writing.md) | Notas personales y proyectos. |
 | [Taller de publicaciones](features/publication-workspace.md) | Preparación y exportación de contenido literario. |
 | [Navegación y lenguaje visual](ux/navigation-and-visual-language.md) | Navegación, temas y metáfora lunar. |
-| [Conceptos y relaciones de datos](architecture/product-data-concepts.md) | Conceptos del dominio sin imponer tecnología. |
+| [Conceptos y relaciones de datos](architecture/product-data-concepts.md) | Conceptos del dominio sin imponer tecnología. |\n| [ADR-001: Stack base Android](architecture/adr-001-android-stack.md) | Decisión aprobada de Kotlin, Android nativo y Jetpack Compose; alcance y cuestiones técnicas aún abiertas. |
 | [Hoja de ruta](roadmap.md) | Etapas y prioridades. |
 | [Plan de desarrollo por Sprints](development/sprint-plan.md) | Backlog diario, estimaciones, criterios de finalización y gestión en GitHub. |
 | [Decisiones pendientes](open-decisions.md) | Preguntas aún no resueltas. |
