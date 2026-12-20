@@ -1,0 +1,1 @@
+docs: specify literary publication workspace
