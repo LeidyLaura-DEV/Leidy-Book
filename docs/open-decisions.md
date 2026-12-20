@@ -57,7 +57,7 @@ Quedan pendientes únicamente detalles de especificación y evaluación técnica
 
 ## 7. UX y accesibilidad
 
-- **DEC-21 — Mapa de navegación:** definir pantallas y rutas completas.
+- **DEC-21 — Mapa de navegación:** el mapa inicial de áreas del MVP está aprobado: Biblioteca, Estadísticas, Historial, Papelera y Ajustes. Escritura y Preparación de publicaciones pueden mostrarse como «Próximamente», sin funcionalidad disponible. La definición de pantallas, rutas completas y navegación secundaria sigue pendiente.
 - **DEC-22 — Identidad visual:** elegir paleta, tipografías, iconos y logotipo.
 - **DEC-23 — Accesibilidad:** definir criterios verificables de contraste, texto escalable, accesibilidad del lector y navegación asistida.
 
@@ -69,7 +69,17 @@ Quedan pendientes únicamente detalles de especificación y evaluación técnica
 - **DEC-27 — Seguridad y persistencia:** decisiones técnicas pendientes de evaluación.
 - **DEC-28 — Dispositivos objetivo:** definir versiones mínimas de Android y dispositivos de referencia para pruebas.
 
-## 9. Regla para cerrar una decisión
+## 9. Priorización de decisiones pendientes
+
+Las decisiones abiertas se priorizarán por impacto y dependencia:
+
+- **Bloqueantes:** impiden diseñar o implementar correctamente una función del MVP; deben resolverse antes de avanzar con esa función.
+- **Importantes:** son necesarias antes de completar y validar la función correspondiente.
+- **Posteriores:** pueden esperar a una versión futura o a resultados de investigación y pruebas técnicas.
+
+Esta clasificación no cierra por sí misma ninguna decisión técnica ni convierte recomendaciones en requisitos aprobados. La prioridad debe revisarse cuando cambien las dependencias o aparezca nueva evidencia.
+
+## 10. Regla para cerrar una decisión
 
 Cada decisión importante deberá registrar:
 1. Contexto y necesidad.
