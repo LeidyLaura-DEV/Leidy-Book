@@ -55,10 +55,10 @@ La primera entrega de valor es el MVP de lectura y estadísticas al terminar el 
 | 1 | **Completado:** aprobar el MVP de lectura y estadísticas; incluir frases destacadas, resaltados personalizados, marcadores y exportación de fichas/estadísticas como imágenes. Excluir notas vinculadas a fragmentos, TTS, animaciones configurables, escritura y publicaciones del MVP. Aclarar independencia entre libro, ficha de recopilación y archivo; aprobar reglas estadísticas iniciales; separar estadísticas e historial. Actualizar documentación y decisiones pendientes. |
 | 2 | **Completado:** aprobar páginas lógicas estables; definir página leída, saltos, retrocesos, última página, umbral de cinco páginas, rechazo y nueva pregunta tras diez páginas adicionales, conservación del progreso, pausa, abandono y relecturas. Se decide no contabilizar sesiones ni tiempo efectivo en el MVP. Mantener pendiente la validación técnica de paginación EPUB y compatibilidad por formato. |
 | 3 | **Completado:** definir varios archivos por libro; agrupación opcional o separación de ediciones; experiencias de lectura independientes; estado general por prioridad; relación de frases, resaltados y marcadores con el libro y referencia opcional al archivo; ficha persistente que puede recrearse sin recuperar personalizaciones eliminadas; valoración individual y promedio general. Actualizar los conceptos de datos y requisitos relacionados. |
-| 4 | Cerrar reglas funcionales de eliminación de archivo y ficha, relaciones de datos, papelera, restauración, respaldo y privacidad. |
-| 5 | Elaborar criterios de aceptación del MVP, flujos principales y mapa inicial de navegación. Actualizar decisiones pendientes y referencias cruzadas. |
+| 4 | **Completado:** aprobar reglas de eliminación, papelera, restauración, copias de seguridad, alcance de los datos respaldados y protección reforzada. Los detalles técnicos permanecen pendientes. |
+| 5 | **Completado:** aprobar criterios de aceptación detallados, documentar los nueve flujos principales del MVP, establecer el mapa inicial de navegación, limitar la búsqueda a biblioteca y priorizar decisiones pendientes. Trasladar a versiones posteriores las tareas de notas vinculadas y animaciones configurables. |
 
-**Entregables:** especificación del MVP revisada, criterios de aceptación, flujos principales y decisiones pendientes priorizadas. Los Días 1, 2 y 3 están completados y documentados; los días restantes completarán reglas y criterios de aceptación. El Día 1 deja aprobado el alcance funcional inicial y actualizado en la documentación; los días restantes completarán reglas y criterios de aceptación.
+**Entregables:** especificación del MVP revisada, criterios de aceptación detallados, flujos principales, mapa inicial de navegación y decisiones pendientes priorizadas. Los cinco días del Sprint 0 quedan completados y documentados.
 
 **Criterio de salida:** no quedan contradicciones críticas en los flujos de importar, leer, registrar, consultar, eliminar y recuperar información. Las cuestiones que necesiten evidencia técnica permanecen explícitamente abiertas.
 
@@ -105,7 +105,7 @@ La primera entrega de valor es el MVP de lectura y estadísticas al terminar el 
 | 1 | Implementar entidades y operaciones de ficha bibliográfica y metadatos. |
 | 2 | Implementar persistencia local y repositorios/servicios de acceso a datos. |
 | 3 | Modelar archivos, procedencia, estados, eventos de lectura y relecturas. |
-| 4 | Modelar frases, notas, marcadores y relaciones con la ficha; gestionar referencias a archivos. |
+| 4 | Modelar frases, resaltados y marcadores del MVP y sus relaciones con el libro; gestionar referencias a archivos. Las notas vinculadas a fragmentos quedan fuera del MVP y se trasladan a una etapa posterior. |
 | 5 | Probar creación, edición, consulta, persistencia tras reinicio e integridad de relaciones. |
 
 **Entregable:** capa de datos local probada.
@@ -149,7 +149,7 @@ La primera entrega de valor es el MVP de lectura y estadísticas al terminar el 
 | 1 | Integrar el motor EPUB y abrir libros importados. |
 | 2 | Implementar redistribución y ajuste de tamaño de letra. |
 | 3 | Implementar navegación por capítulos y recuperación de posición. |
-| 4 | Implementar animaciones de cambio de página y preferencias visuales acordadas. |
+| 4 | Implementar y validar los controles de presentación y preferencias visuales acordados, sin incorporar animaciones configurables de cambio de página al MVP. |
 | 5 | Probar EPUB con distintas estructuras, imágenes, capítulos y casos incompatibles. Documentar límites del motor. |
 
 **Entregable:** lector EPUB funcional y probado con un conjunto representativo de archivos.
