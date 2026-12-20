@@ -15,16 +15,16 @@ Las actividades de una vida lectora suelen estar distribuidas entre distintas ap
 ## 3. Áreas del producto
 
 ### 3.1 Lectura y biblioteca
-Permite importar libros digitales PDF y EPUB desde el dispositivo, organizarlos y leerlos. Incluye marcadores, selección de texto, resaltados, notas y lectura en voz alta mediante las capacidades disponibles en Android.
+Permite importar libros digitales PDF y EPUB desde el dispositivo, organizarlos y leerlos. El MVP incluye frases destacadas, resaltados personalizados y marcadores. La lectura en voz alta y las notas vinculadas a fragmentos se reservan para una versión posterior.
 
-### 3.2 Estadísticas y diario
-Permite registrar libros leídos, lecturas en curso, pausas, abandonos y relecturas. Incluye fichas literarias y estadísticas por períodos, géneros y autores. Debe permitir registrar retrospectivamente libros leídos fuera de la aplicación o antes de instalarla.
+### 3.2 Estadísticas e historial
+Son secciones independientes y relacionadas. Las estadísticas presentan resúmenes, métricas y tendencias; el historial conserva la cronología de experiencias y acontecimientos de lectura. Incluye fichas literarias y estadísticas por períodos, géneros y autores. Debe permitir registrar retrospectivamente libros leídos fuera de la aplicación o antes de instalarla.
 
 ### 3.3 Escritura
-Ofrece dos modalidades: notas personales organizadas por carpetas o temas, y proyectos de escritura, como novelas, con organización de borradores y capítulos. El guardado automático es un requisito importante.
+Ofrece dos modalidades: notas personales organizadas por carpetas o temas, y proyectos de escritura, como novelas, con organización de borradores y capítulos. Se planifica para una etapa posterior al MVP.
 
 ### 3.4 Preparación de publicaciones
-Permite preparar reseñas, citas, reflexiones y carruseles destinados principalmente a Instagram y Facebook. La primera etapa contempla crear y exportar contenido; no contempla publicar automáticamente en redes.
+Permite preparar reseñas, citas, reflexiones y carruseles destinados principalmente a Instagram y Facebook. Se planifica para una etapa posterior. La publicación automática en redes no forma parte de la primera versión.
 
 ## 4. Usuarios y uso
 
@@ -40,15 +40,34 @@ Permite preparar reseñas, citas, reflexiones y carruseles destinados principalm
 3. **Experiencia ligera:** evitar consumos innecesarios de almacenamiento y memoria.
 4. **Integración coherente:** los módulos comparten datos cuando exista una relación funcional real.
 5. **Datos personales bajo control local:** la información permanece en el dispositivo, con mecanismos de copia de seguridad por definir.
-6. **Separación de conceptos:** una ficha bibliográfica no depende de que el archivo digital esté presente.
-7. **Evolución gradual:** priorizar lectura y estadísticas antes de ampliar escritura y publicaciones.
+6. **Separación de conceptos:** el libro, la ficha de recopilación y el archivo digital son conceptos distintos. Eliminar la ficha o el archivo no debe eliminar la información que permanece asociada al libro.
+7. **Evolución gradual:** el MVP prioriza lectura, registro, historial y estadísticas antes de ampliar escritura y publicaciones.
 8. **Decisiones trazables:** no convertir ideas o recomendaciones en requisitos aprobados sin confirmación.
 
-## 6. Alcance de la primera versión
+## 6. Alcance de la primera versión (MVP)
 
-La prioridad inicial es que la persona pueda importar un libro, abrirlo, leerlo, desplazarse por su contenido y registrar información de esa experiencia en las estadísticas.
+La primera versión se limita al **MVP de lectura y estadísticas**. Su recorrido principal es importar o registrar un libro, leerlo cuando exista un archivo compatible, guardar información de lectura, consultar su historial y revisar estadísticas.
 
-El producto completo contempla las cuatro áreas, pero su desarrollo debe ser progresivo. La planificación está descrita en [la hoja de ruta](../roadmap.md).
+Incluye:
+- Biblioteca e importación de archivos PDF y EPUB.
+- Lectores PDF y EPUB.
+- Seguimiento de progreso, posición y estados de lectura.
+- Fichas de libro y registro de primeras lecturas y relecturas.
+- Estadísticas e historial como secciones diferenciadas.
+- Guardado de frases destacadas.
+- Resaltados personalizados.
+- Marcadores.
+- Exportación de fichas y estadísticas como imágenes.
+
+No incluye en el MVP:
+- Notas vinculadas a fragmentos ni un espacio independiente de notas.
+- Lectura en voz alta (TTS).
+- Animaciones de cambio de página configurables.
+- Proyectos de escritura y editor de borradores.
+- Taller de publicaciones.
+- Publicación automática o programación en redes sociales.
+
+La exclusión de una capacidad del MVP no significa que se descarte del producto: algunas se consideran para versiones posteriores.
 
 ## 7. Límites explícitos
 
@@ -58,8 +77,8 @@ El producto completo contempla las cuatro áreas, pero su desarrollo debe ser pr
 - Funcionamiento esencial sin Internet.
 - Formatos de lectura iniciales: PDF y EPUB.
 - Idioma inicial: español.
-- Sin OCR en la primera versión.
-- Sin publicación automática en redes en la primera etapa.
+- Sin OCR en el MVP.
+- Sin publicación automática en redes en el MVP.
 - Sin tecnología, lenguaje, motor de base de datos ni arquitectura seleccionados todavía.
 
 ## 8. Referencias de producto
@@ -68,4 +87,4 @@ UB Reader, Lite Writer y Wattpad son referencias para analizar experiencias y pa
 
 ## 9. Estado de definición
 
-La visión general y las cuatro áreas están acordadas. Permanecen abiertas decisiones de detalle sobre navegación de la biblioteca, reglas de eliminación de datos relacionados, copia de seguridad, métricas exactas y aspectos técnicos. Se mantienen registradas en [Decisiones pendientes](../open-decisions.md).
+La decisión de alcance del MVP de lectura y estadísticas está aprobada. Permanecen abiertas decisiones de detalle sobre paginación EPUB, contabilización de páginas leídas, restauración, copias de seguridad, navegación, accesibilidad y especificaciones de exportación. Se mantienen registradas en [Decisiones pendientes](../open-decisions.md).
