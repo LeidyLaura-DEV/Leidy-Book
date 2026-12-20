@@ -218,29 +218,29 @@ La primera entrega de valor es el MVP de lectura y estadísticas al terminar el 
 
 ### Sprint 11 — Eliminación y papelera
 
-**Objetivo:** eliminar y recuperar información sin romper relaciones.
+**Objetivo:** eliminar y recuperar información sin romper relaciones, respetando la papelera única, el plazo de 30 días y la inclusión de elementos eliminados en estadísticas e historial.
 
 | Día | Trabajo previsto |
 |---|---|
-| 1 | Implementar por separado eliminación de archivo digital y eliminación de ficha. |
-| 2 | Implementar papelera y estados de elementos eliminados. |
-| 3 | Implementar restauración con sus relaciones y datos asociados. |
-| 4 | Implementar expiración y eliminación definitiva al cumplirse 30 días, según política aprobada. |
-| 5 | Probar eliminación/restauración de fichas, archivos, notas, frases, marcadores y eventos. |
+| 1 | Implementar por separado eliminación de archivo digital, ficha y libro completo, enviándolos a la papelera única. |
+| 2 | Implementar clasificación de elementos eliminados y conservación de sus relaciones; mantenerlos incluidos en estadísticas e historial. |
+| 3 | Implementar restauración agrupada de libros y revisión de conflictos, respetando los elementos que ya estaban individualmente en papelera. |
+| 4 | Implementar expiración a los 30 días naturales desde cada eliminación y vaciado manual. |
+| 5 | Probar eliminación/restauración, integridad de relaciones y ausencia de duplicación en estadísticas e historial. |
 
 **Entregable:** papelera y reglas de eliminación verificadas.
 
 ### Sprint 12 — Copias de seguridad y recuperación
 
-**Objetivo:** proteger los datos personales frente a pérdidas.
+**Objetivo:** proteger los datos personales frente a pérdidas mediante copias manuales y automáticas locales, con frecuencia configurable y protección reforzada. Las copias incluyen datos de la aplicación y excluyen archivos PDF/EPUB importados.
 
 | Día | Trabajo previsto |
 |---|---|
-| 1 | Definir formato, alcance, ubicación y protección de copias según decisiones aprobadas. |
-| 2 | Implementar creación y exportación de copias. |
-| 3 | Implementar restauración y validación de integridad. |
-| 4 | Gestionar interrupciones, errores, espacio insuficiente y copias inválidas. |
-| 5 | Probar respaldo/restauración, privacidad y funcionamiento sin conexión. Documentar el procedimiento. |
+| 1 | Especificar formato, contenido, exclusiones, frecuencia configurable y protección reforzada sin anticipar tecnología. |
+| 2 | Implementar creación de copias manuales y automáticas en almacenamiento local. |
+| 3 | Implementar restauración y validación de integridad, contemplando que los PDF/EPUB deberán importarse nuevamente. |
+| 4 | Gestionar interrupciones, errores, espacio insuficiente, copias inválidas y configuración de frecuencia. |
+| 5 | Probar respaldo/restauración, privacidad y funcionamiento sin conexión; documentar limitaciones del respaldo local. |
 
 **Entregable:** respaldo y restauración probados.
 
@@ -378,7 +378,7 @@ No es obligatorio crear todos los Issues desde el primer día. Conviene crear el
 
 - **Compatibilidad PDF/EPUB:** los motores pueden diferir en selección de texto, ubicación, navegación y memoria. Las pruebas de concepto del Sprint 1 son una dependencia crítica.
 - **Regla de cinco páginas:** debe definirse de forma coherente entre PDF y EPUB, especialmente con saltos, cambios de tamaño de letra y reanudaciones.
-- **Respaldo y restauración:** el alcance de archivos digitales frente a metadatos y anotaciones debe estar decidido antes de cerrar el diseño.
+- **Respaldo y restauración:** las reglas funcionales están aprobadas: copias locales de datos de la aplicación, sin PDF/EPUB, manuales y automáticas con frecuencia configurable y protección reforzada. El formato, el mecanismo de protección y la posible exportación a otra ubicación requieren evaluación técnica.
 - **Fechas aproximadas y rachas:** no se deben inventar fechas para completar estadísticas.
 - **TTS:** depende del motor y de las voces disponibles en el dispositivo.
 - **Accesibilidad y dispositivos:** los objetivos mínimos y dispositivos de referencia afectan las pruebas y los umbrales de rendimiento.
