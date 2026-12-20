@@ -15,7 +15,7 @@ Este documento reúne cuestiones que todavía no tienen una respuesta aprobada. 
 - **DEC-06 — Archivos y ediciones:** decidir si una obra puede asociar varios archivos o ediciones.
 - **DEC-07 — Compatibilidad:** establecer variantes de PDF/EPUB y casos de prueba que se soportarán.
 
-## 3. Estadísticas e historial
+## 3. Estadísticas e historial\n\n- **DEC-29 — Seguimiento de progreso:** **cerrada funcionalmente** en Sprint 0, Día 2. Se aprueba el umbral inicial de cinco páginas; si se rechaza el registro, se vuelve a preguntar tras diez páginas adicionales y se permite inicio manual. Se conserva automáticamente el progreso; pausar/abandonar no elimina progreso ni historial; al regresar se puede continuar o iniciar una relectura independiente. No se contabilizan sesiones ni tiempo efectivo en el MVP.
 
 Las reglas semánticas principales ya están aprobadas y se encuentran en `docs/features/reading-statistics.md`. Quedan por precisar:
 
