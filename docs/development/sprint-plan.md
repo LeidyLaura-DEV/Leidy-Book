@@ -68,15 +68,15 @@ La primera entrega de valor es el MVP de lectura y estadísticas al terminar el 
 
 | Día | Trabajo previsto |
 |---|---|
-| 1 | Definir criterios para comparar alternativas Android: rendimiento, mantenimiento, curva de aprendizaje, accesibilidad, ecosistema y compatibilidad. |
+| 1 | **Completado:** aprobar la matriz ponderada de evaluación (escala 1–5 y criterios/pesos documentados), aplicar los filtros obligatorios de descarte y seleccionar **Kotlin + Android nativo + Jetpack Compose**. Registrar que las puntuaciones comparativas son estimaciones documentales preliminares, no resultados de pruebas experimentales. Mantener sin seleccionar base de datos, arquitectura, motor PDF, versión mínima Android y mecanismos de seguridad/persistencia. Readium Kotlin queda como candidato recomendado para EPUB, no como selección definitiva. |
 | 2 | Crear pruebas de concepto para abrir y navegar PDF; evaluar documentos grandes y uso de memoria. |
 | 3 | Evaluar motores EPUB, selección de texto, persistencia de posición, importación y exportación. Investigar paginación EPUB estable independiente del tamaño de letra y compatibilidad con referencias de página originales. |
 | 4 | Comparar almacenamiento local, arquitectura, estrategia offline, seguridad, respaldo y restauración. |
 | 5 | Documentar alternativas, resultados, riesgos y recomendación. Aprobar el stack y registrar decisiones arquitectónicas (ADR). |
 
-**Entregables:** stack aprobado, arquitectura inicial, resultados de pruebas de concepto y ADR.
+**Entregables:** decisión inicial de lenguaje, plataforma e interfaz documentada; matriz de evaluación; pruebas de concepto PDF/EPUB; evaluación de persistencia, arquitectura, seguridad y respaldo; ADR con decisiones y cuestiones abiertas.
 
-**Criterio de salida:** las tecnologías críticas han sido probadas; las decisiones no se basan únicamente en popularidad o preferencia.
+**Criterio de salida:** el stack base está aprobado y las tecnologías críticas restantes cuentan con evidencia suficiente de pruebas. La selección de Kotlin + Android nativo + Jetpack Compose no implica que el motor PDF, la solución EPUB, la base de datos ni la arquitectura estén resueltos.
 
 ---
 
