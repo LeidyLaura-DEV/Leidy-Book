@@ -17,28 +17,35 @@ Objetivos:
 
 Criterio de salida: documentación coherente, sin contradicciones importantes, con decisiones aprobadas diferenciadas de las pendientes.
 
-## Etapa 1 — Lectura y estadísticas
+## Etapa 1 — MVP de lectura y estadísticas
 
-**Prioridad:** máxima.
+**Prioridad:** máxima. **Alcance aprobado para la primera versión.**
 
-Capacidades contempladas:
+Capacidades incluidas:
 - Importar y leer PDF y EPUB.
 - Organizar la biblioteca.
-- Mantener progreso, marcadores, resaltados, notas y frases.
+- Mantener progreso y posición de lectura.
+- Guardar frases destacadas, aplicar resaltados personalizados y crear marcadores.
 - Registrar libros, estados de lectura y relecturas.
-- Consultar fichas y estadísticas.
+- Consultar fichas literarias, historial y estadísticas.
 - Exportar fichas y estadísticas como imágenes.
+- Funcionamiento esencial offline, persistencia local, respaldo y recuperación.
 
-Esta etapa debe validar que el flujo central —importar, leer, registrar y consultar— funciona de forma fiable y sin depender de Internet.
+Las estadísticas y el historial serán secciones independientes, aunque se alimenten de los mismos registros de lectura.
+
+Esta etapa debe validar que el flujo central —importar o registrar, leer, guardar información, consultar historial y estadísticas— funciona de forma fiable y sin depender de Internet.
 
 ## Etapa 2 — Escritura y publicaciones
 
-Capacidades contempladas:
+Capacidades previstas para versiones posteriores:
 - Notas personales organizadas.
+- Notas vinculadas a fragmentos de libros.
 - Proyectos de escritura y borradores.
 - Guardado automático.
 - Preparación de reseñas, citas, reflexiones y carruseles.
 - Exportación de contenido preparado.
+
+La lectura en voz alta (TTS) y las animaciones configurables de página también quedan fuera del MVP y podrán reevaluarse para una versión posterior.
 
 ## Etapa 3 — Integraciones y publicación
 
