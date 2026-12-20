@@ -7,46 +7,59 @@ Este documento consolida las capacidades funcionales conocidas. Los detalles esp
 - **Aprobado:** comportamiento acordado.
 - **Parcial:** capacidad acordada, pero faltan reglas o detalles.
 - **Pendiente:** no debe considerarse cerrado hasta decidirlo.
-- **Fuera de alcance:** no se contempla en la primera etapa.
+- **Fuera del MVP:** capacidad prevista para una versión posterior o no incluida en la primera versión.
 
 ## 2. Biblioteca y lectura
 
 | ID | Requisito | Estado |
 |---|---|---|
-| RF-LEC-01 | Importar archivos locales PDF y EPUB. | Aprobado |
-| RF-LEC-02 | Mostrar una biblioteca de libros importados. | Aprobado |
-| RF-LEC-03 | Buscar por título o autor. | Aprobado |
-| RF-LEC-04 | Ordenar por título, autor o fecha de incorporación, ascendente o descendente. | Aprobado |
-| RF-LEC-05 | Conservar metadatos como título, autor y género, sin exigir ISBN, editorial ni año. | Aprobado |
-| RF-LEC-06 | Seleccionar texto y guardar frases, resaltar, añadir notas o copiar. | Aprobado |
-| RF-LEC-07 | Configurar colores de resaltado y asignarles nombres. | Aprobado |
-| RF-LEC-08 | Crear marcadores para recordar el punto de lectura o señalar una página especial. | Aprobado |
-| RF-LEC-09 | Usar lectura en voz alta cuando sea compatible con el dispositivo. | Aprobado, sujeto a capacidades del dispositivo |
-| RF-LEC-10 | Ajustar tamaño de letra en formatos que lo permitan, principalmente EPUB. | Aprobado |
-| RF-LEC-11 | Elegir animación de paso de página. | Aprobado |
-| RF-LEC-12 | Navegar por PDF con desplazamiento vertical u horizontal. | Aprobado |
-| RF-LEC-13 | Cargar contenido visible, preparar contenido cercano y atender saltos distantes bajo demanda. | Aprobado como criterio |
-| RF-LEC-14 | Aplicar OCR a PDF escaneados. | Fuera de alcance actual |
+| RF-LEC-01 | Importar archivos locales PDF y EPUB. | MVP |
+| RF-LEC-02 | Mostrar una biblioteca de libros importados. | MVP |
+| RF-LEC-03 | Buscar por título o autor. | MVP |
+| RF-LEC-04 | Ordenar por título, autor o fecha de incorporación, ascendente o descendente. | MVP |
+| RF-LEC-05 | Conservar metadatos como título, autor y género, sin exigir ISBN, editorial ni año. | MVP |
+| RF-LEC-06 | Seleccionar texto y guardar frases o resaltarlo, cuando el formato lo permita. | MVP |
+| RF-LEC-07 | Configurar colores de resaltado y asignarles nombres. | MVP |
+| RF-LEC-08 | Crear marcadores para recordar el punto de lectura o señalar una página especial. | MVP |
+| RF-LEC-09 | Usar lectura en voz alta cuando sea compatible con el dispositivo. | Fuera del MVP |
+| RF-LEC-10 | Ajustar tamaño de letra en formatos que lo permitan, principalmente EPUB. | MVP |
+| RF-LEC-11 | Elegir animación de paso de página. | Fuera del MVP |
+| RF-LEC-12 | Navegar por PDF con desplazamiento vertical u horizontal. | MVP |
+| RF-LEC-13 | Cargar contenido visible, preparar contenido cercano y atender saltos distantes bajo demanda. | MVP |
+| RF-LEC-14 | Aplicar OCR a PDF escaneados. | Fuera del MVP |
 
 Detalles: [Lectura y biblioteca](../features/reading-and-library.md).
 
-## 3. Estadísticas y diario
+## 3. Estadísticas e historial
 
 | ID | Requisito | Estado |
 |---|---|---|
-| RF-EST-01 | Asociar una ficha a un libro aunque no exista un archivo digital local. | Aprobado |
-| RF-EST-02 | Registrar libros leídos con anterioridad o en papel, Wattpad u otra plataforma. | Aprobado |
-| RF-EST-03 | Indicar procedencia: físico, Wattpad, PDF, EPUB u otra plataforma. | Aprobado |
-| RF-EST-04 | Usar estados Pendiente, Leyendo, En pausa, Abandonado y Leído. | Aprobado |
-| RF-EST-05 | Al alcanzar cinco páginas leídas, preguntar si se desea iniciar el registro; iniciarlo solo tras confirmación. | Aprobado |
-| RF-EST-06 | Al llegar al final, preguntar si se terminó; requerir confirmación para marcar Leído. | Aprobado |
-| RF-EST-07 | Incluir en la ficha título, autor, fechas, calificación de 1 a 10, género predominante, frases y sinopsis. | Aprobado |
-| RF-EST-08 | Permitir editar frases guardadas y sinopsis. | Aprobado |
-| RF-EST-09 | Registrar fechas históricas exactas o aproximadas. | Aprobado |
-| RF-EST-10 | Registrar relecturas sin duplicar el total de libros únicos terminados. | Aprobado |
-| RF-EST-11 | Mostrar estadísticas mensuales y anuales, rachas, preferencias, géneros y autores. | Aprobado; fórmulas pendientes |
-| RF-EST-12 | Exportar fichas literarias como imágenes a la galería. | Aprobado |
-| RF-EST-13 | Compartir estadísticas como imágenes. | Aprobado; formatos y plantillas pendientes |
+| RF-EST-01 | Asociar la información de una obra a un libro aunque no exista un archivo digital local. | MVP |
+| RF-EST-02 | Registrar libros leídos con anterioridad o en papel, Wattpad u otra plataforma. | MVP |
+| RF-EST-03 | Indicar procedencia de cada experiencia de lectura: físico, Wattpad, PDF, EPUB u otra. | MVP |
+| RF-EST-04 | Usar estados Pendiente, Leyendo, En pausa, Abandonado y Leído. | MVP |
+| RF-EST-05 | Al alcanzar cinco páginas leídas, preguntar si se desea iniciar el registro; iniciarlo solo tras confirmación. | MVP; definición de página leída pendiente |
+| RF-EST-06 | Al llegar al final, preguntar si se terminó; requerir confirmación para marcar Leído. | MVP |
+| RF-EST-07 | Incluir en la ficha título, autor, fechas, calificación de 1 a 10, género predominante, frases y sinopsis. | MVP |
+| RF-EST-08 | Permitir editar frases guardadas y sinopsis. | MVP |
+| RF-EST-09 | Registrar fechas históricas exactas o aproximadas. | MVP |
+| RF-EST-10 | Registrar relecturas sin duplicar el total de libros únicos terminados. | MVP |
+| RF-EST-11 | Mostrar estadísticas mensuales y anuales, rachas, preferencias, géneros y autores. | MVP; reglas de cálculo definidas en este documento |
+| RF-EST-12 | Exportar fichas literarias como imágenes a la galería. | MVP |
+| RF-EST-13 | Exportar estadísticas como imágenes. | MVP; plantillas y formatos visuales pendientes |
+| RF-EST-14 | Ofrecer una sección de historial cronológico independiente de la sección de estadísticas. | MVP |
+
+### 3.1 Reglas estadísticas aprobadas
+
+1. Los libros terminados se asignan al período según su **fecha de finalización**.
+2. Una obra cuenta una sola vez en el total de libros únicos terminados, aunque tenga varias experiencias de lectura.
+3. Una relectura incompleta no cuenta como una lectura terminada.
+4. La racha puede mantenerse registrando actividad lectora realizada en un libro físico, Wattpad u otra procedencia, aunque no se haya leído dentro del lector de Leidy-Book.
+5. Solo los libros terminados se incluyen en los cálculos de valoración.
+6. Cada libro se cuenta una sola vez al calcular estadísticas por género; los géneros secundarios no deben multiplicar el conteo del libro.
+7. La duración de lectura se calcula mediante los días naturales transcurridos entre la fecha de inicio y la fecha de finalización. No representa tiempo efectivo dedicado a leer.
+
+Las reglas anteriores definen el significado de las métricas. Todavía deben especificarse detalles de cálculo de rachas, fechas aproximadas, límites de período y presentación de datos incompletos. En particular, no se deben inventar fechas para completar rachas históricas.
 
 Detalles: [Estadísticas y diario](../features/reading-statistics.md).
 
@@ -54,12 +67,14 @@ Detalles: [Estadísticas y diario](../features/reading-statistics.md).
 
 | ID | Requisito | Estado |
 |---|---|---|
-| RF-ESC-01 | Ofrecer un espacio de notas personales. | Aprobado |
-| RF-ESC-02 | Organizar notas mediante carpetas o temas. | Aprobado |
-| RF-ESC-03 | Ofrecer una modalidad de proyectos de escritura. | Aprobado |
-| RF-ESC-04 | Organizar proyectos como novelas mediante borradores y capítulos. | Aprobado |
-| RF-ESC-05 | Guardar automáticamente para reducir pérdidas ante cierres inesperados. | Aprobado |
+| RF-ESC-01 | Ofrecer un espacio de notas personales. | Fuera del MVP |
+| RF-ESC-02 | Organizar notas mediante carpetas o temas. | Fuera del MVP |
+| RF-ESC-03 | Ofrecer una modalidad de proyectos de escritura. | Fuera del MVP |
+| RF-ESC-04 | Organizar proyectos como novelas mediante borradores y capítulos. | Fuera del MVP |
+| RF-ESC-05 | Guardar automáticamente para reducir pérdidas ante cierres inesperados. | Fuera del MVP |
 | RF-ESC-06 | Incluir historial avanzado de versiones. | Pospuesto / no prioritario |
+
+Las notas vinculadas a fragmentos del lector también quedan fuera del MVP y se reservan para una versión posterior.
 
 Detalles: [Espacio de escritura](../features/writing.md).
 
@@ -67,11 +82,11 @@ Detalles: [Espacio de escritura](../features/writing.md).
 
 | ID | Requisito | Estado |
 |---|---|---|
-| RF-PUB-01 | Preparar contenido destinado a Instagram y Facebook. | Aprobado |
-| RF-PUB-02 | Contemplar reseñas, citas, reflexiones y carruseles. | Aprobado |
-| RF-PUB-03 | Guardar borradores y organizarlos por tema. | Aprobado |
-| RF-PUB-04 | Aplicar diseños y exportar resultados. | Aprobado en principio; formatos por especificar |
-| RF-PUB-05 | Publicar automáticamente en redes sociales. | Fuera de alcance de la primera etapa |
+| RF-PUB-01 | Preparar contenido destinado a Instagram y Facebook. | Fuera del MVP |
+| RF-PUB-02 | Contemplar reseñas, citas, reflexiones y carruseles. | Fuera del MVP |
+| RF-PUB-03 | Guardar borradores y organizarlos por tema. | Fuera del MVP |
+| RF-PUB-04 | Aplicar diseños y exportar resultados. | Fuera del MVP |
+| RF-PUB-05 | Publicar automáticamente en redes sociales. | Fuera del MVP y no comprometido para etapas posteriores |
 
 Detalles: [Taller de publicaciones](../features/publication-workspace.md).
 
@@ -79,17 +94,17 @@ Detalles: [Taller de publicaciones](../features/publication-workspace.md).
 
 | ID | Requisito | Estado |
 |---|---|---|
-| RF-DAT-01 | Almacenar localmente los datos principales. | Aprobado |
-| RF-DAT-02 | Disponer de un mecanismo de copia de seguridad. | Aprobado; mecanismo pendiente |
-| RF-DAT-03 | Disponer de una papelera dentro de la aplicación. | Aprobado |
-| RF-DAT-04 | Eliminar definitivamente tras 30 días los elementos en papelera que no se hayan recuperado. | Aprobado |
-| RF-DAT-05 | Distinguir entre eliminar un archivo digital y eliminar una ficha. | Aprobado |
-| RF-DAT-06 | Si se elimina solo el archivo, conservar la ficha y sus datos asociados. | Aprobado |
-| RF-DAT-07 | Definir qué ocurre con los datos relacionados al eliminar una ficha. | Pendiente |
+| RF-DAT-01 | Almacenar localmente los datos principales. | MVP |
+| RF-DAT-02 | Disponer de un mecanismo de copia de seguridad. | MVP; mecanismo pendiente |
+| RF-DAT-03 | Disponer de una papelera dentro de la aplicación. | MVP |
+| RF-DAT-04 | Mantener recuperables durante 30 días los elementos enviados a papelera. | MVP |
+| RF-DAT-05 | Distinguir entre eliminar un archivo digital y eliminar la ficha de recopilación. | MVP |
+| RF-DAT-06 | Eliminar un archivo sin eliminar la información asociada al libro. | MVP |
+| RF-DAT-07 | Eliminar la ficha de recopilación sin eliminar la información que permanece asociada al libro. | MVP |
 
 ## 7. Navegación y preferencias
 
-- Menú lateral desplegable desde la izquierda. **Aprobado.**
+- Menú lateral desplegable desde la izquierda. **Aprobado; alcance de navegación pendiente de detalle.**
 - Barra de búsqueda en la zona superior derecha. **Aprobado.**
 - Tema claro y tema oscuro. **Aprobado.**
 - Idioma inicial español. **Aprobado.**
