@@ -52,13 +52,13 @@ La primera entrega de valor es el MVP de lectura y estadísticas al terminar el 
 
 | Día | Trabajo previsto |
 |---|---|
-| 1 | Revisar visión y alcance. Clasificar funcionalidades del MVP, posteriores y fuera de alcance. Identificar contradicciones y dependencias entre documentos. |
+| 1 | **Completado:** aprobar el MVP de lectura y estadísticas; incluir frases destacadas, resaltados personalizados, marcadores y exportación de fichas/estadísticas como imágenes. Excluir notas vinculadas a fragmentos, TTS, animaciones configurables, escritura y publicaciones del MVP. Aclarar independencia entre libro, ficha de recopilación y archivo; aprobar reglas estadísticas iniciales; separar estadísticas e historial. Actualizar documentación y decisiones pendientes. |
 | 2 | Precisar reglas de lectura: progreso, página leída, saltos, reanudación, PDF, EPUB y marcadores. Registrar lo que dependa de pruebas técnicas. |
 | 3 | Precisar el modelo conceptual: ficha, archivo, procedencia, evento de lectura, primera lectura, relectura y fechas exactas o aproximadas. |
 | 4 | Cerrar reglas funcionales de eliminación de archivo y ficha, relaciones de datos, papelera, restauración, respaldo y privacidad. |
 | 5 | Elaborar criterios de aceptación del MVP, flujos principales y mapa inicial de navegación. Actualizar decisiones pendientes y referencias cruzadas. |
 
-**Entregables:** especificación del MVP revisada, criterios de aceptación, flujos principales y decisiones pendientes priorizadas.
+**Entregables:** especificación del MVP revisada, criterios de aceptación, flujos principales y decisiones pendientes priorizadas. El Día 1 deja aprobado el alcance funcional inicial y actualizado en la documentación; los días restantes completarán reglas y criterios de aceptación.
 
 **Criterio de salida:** no quedan contradicciones críticas en los flujos de importar, leer, registrar, consultar, eliminar y recuperar información. Las cuestiones que necesiten evidencia técnica permanecen explícitamente abiertas.
 
@@ -70,7 +70,7 @@ La primera entrega de valor es el MVP de lectura y estadísticas al terminar el 
 |---|---|
 | 1 | Definir criterios para comparar alternativas Android: rendimiento, mantenimiento, curva de aprendizaje, accesibilidad, ecosistema y compatibilidad. |
 | 2 | Crear pruebas de concepto para abrir y navegar PDF; evaluar documentos grandes y uso de memoria. |
-| 3 | Evaluar motores EPUB, selección de texto, persistencia de posición, TTS, importación y exportación. |
+| 3 | Evaluar motores EPUB, selección de texto, persistencia de posición, importación y exportación. Investigar paginación EPUB estable independiente del tamaño de letra y compatibilidad con referencias de página originales. |
 | 4 | Comparar almacenamiento local, arquitectura, estrategia offline, seguridad, respaldo y restauración. |
 | 5 | Documentar alternativas, resultados, riesgos y recomendación. Aprobar el stack y registrar decisiones arquitectónicas (ADR). |
 
@@ -156,17 +156,17 @@ La primera entrega de valor es el MVP de lectura y estadísticas al terminar el 
 
 ### Sprint 7 — Herramientas del lector
 
-**Objetivo:** incorporar selección, anotaciones y herramientas de apoyo.
+**Objetivo:** incorporar selección, frases destacadas, resaltados y marcadores del MVP.
 
 | Día | Trabajo previsto |
 |---|---|
 | 1 | Implementar selección de texto y menú contextual en los formatos donde sea compatible. |
-| 2 | Implementar guardado y edición de frases y notas vinculadas a libro y ubicación. |
+| 2 | Implementar guardado y edición de frases asociadas al libro y, cuando sea posible, a su ubicación. Las notas vinculadas a fragmentos quedan fuera del MVP. |
 | 3 | Implementar resaltados, colores configurables con nombres y marcadores personales. |
-| 4 | Integrar lectura en voz alta mediante TTS de Android y estados de disponibilidad/errores. |
+| 4 | Probar persistencia, edición y recuperación de frases, resaltados y marcadores en PDF y EPUB. TTS queda fuera del MVP. |
 | 5 | Probar herramientas en PDF y EPUB, verificando persistencia y diferencias entre motores. |
 
-**Entregable:** herramientas de lectura integradas.
+**Entregable:** frases destacadas, resaltados personalizados y marcadores integrados.
 
 **Criterio:** no asumir que ambos formatos ofrecen idénticas capacidades de selección o ubicación. Informar correctamente cuando una función no esté disponible.
 
@@ -192,10 +192,10 @@ La primera entrega de valor es el MVP de lectura y estadísticas al terminar el 
 
 | Día | Trabajo previsto |
 |---|---|
-| 1 | Implementar ficha literaria con título, autor, fechas, calificación, género, frases y sinopsis. |
+| 1 | Implementar la ficha de recopilación con título, autor, fechas, calificación, género, frases y sinopsis, sin hacerla propietaria exclusiva de los datos del libro. |
 | 2 | Implementar conteos de libros únicos, primeras lecturas y relecturas según las reglas acordadas. |
 | 3 | Implementar vistas y agregaciones mensuales y anuales. |
-| 4 | Implementar análisis por géneros, autores, preferencias y rachas, usando fórmulas documentadas. |
+| 4 | Implementar análisis por géneros, autores, preferencias y rachas según las reglas aprobadas; resolver los detalles de cálculo que continúen pendientes. |
 | 5 | Probar fechas aproximadas, registros retrospectivos, períodos sin actividad y consistencia de resultados. |
 
 **Entregable:** fichas y estadísticas funcionales.
@@ -251,7 +251,7 @@ La primera entrega de valor es el MVP de lectura y estadísticas al terminar el 
 | Día | Trabajo previsto |
 |---|---|
 | 1 | Probar el flujo completo de importar, abrir, leer, cerrar y reanudar PDF/EPUB. |
-| 2 | Probar anotaciones, marcadores, progreso, estados, fichas y relecturas. |
+| 2 | Probar frases, resaltados, marcadores, progreso, estados, fichas y relecturas. |
 | 3 | Probar estadísticas, fechas, exportación y papelera. |
 | 4 | Probar offline, rendimiento, documentos grandes, interrupciones y recuperación. |
 | 5 | Corregir defectos prioritarios, ejecutar regresión y preparar una versión candidata del MVP. |
@@ -330,7 +330,7 @@ La primera entrega de valor es el MVP de lectura y estadísticas al terminar el 
 
 | Día | Trabajo previsto |
 |---|---|
-| 1 | Ejecutar pruebas de recorridos completos entre biblioteca, lectura, estadísticas, notas, proyectos y publicaciones. |
+| 1 | Ejecutar pruebas de recorridos completos entre biblioteca, lectura, estadísticas e historial. |
 | 2 | Verificar el funcionamiento offline de todas las funciones esenciales y detectar dependencias de red accidentales. |
 | 3 | Revisar permisos, privacidad, persistencia, respaldo, restauración y recuperación ante fallos. |
 | 4 | Revisar rendimiento, accesibilidad, temas, escalado de texto, pantallas pequeñas y corregir defectos prioritarios. |
