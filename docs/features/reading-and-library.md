@@ -16,12 +16,19 @@ La información asociada al libro puede conservar título, autor, género y otro
 
 El libro, la ficha de recopilación y el archivo digital son conceptos distintos. La ficha presenta de forma organizada la información del libro; no es la propietaria exclusiva de esa información. Eliminar la ficha no elimina los datos que siguen asociados al libro. Eliminar el archivo tampoco elimina esos datos.
 
-### 2.3 Búsqueda y ordenación
+### 2.3 Archivos y ediciones
+
+- Un libro puede tener varios archivos digitales asociados, incluidos archivos PDF y EPUB.
+- La persona decide si distintas ediciones de una misma obra se agrupan bajo un mismo libro o se registran como libros independientes.
+- Cuando las ediciones se registran como libros independientes, sus datos y elementos asociados se mantienen separados: experiencias de lectura, frases, resaltados, marcadores y valoraciones.
+- Eliminar un archivo no elimina el libro ni los demás archivos asociados.
+
+### 2.4 Búsqueda y ordenación
 - Buscar por título o autor.
 - Ordenar por título, autor o fecha de incorporación.
 - Permitir orden ascendente y descendente.
 
-### 2.4 Estanterías y listas
+### 2.5 Estanterías y listas
 Está aprobada la existencia de una biblioteca. La organización definitiva en estanterías, filtros automáticos y listas personalizadas sigue pendiente.
 
 ## 3. Experiencia del lector
@@ -76,7 +83,7 @@ Se contemplan dos usos del marcador:
 - Recordar dónde quedó la lectura.
 - Señalar una página especial para regresar a ella.
 
-La interfaz debe evitar confundir el marcador de posición actual con marcadores personales adicionales.
+La interfaz debe evitar confundir el marcador de posición actual con marcadores personales adicionales. Las frases, los resaltados y los marcadores se asocian al libro; cuando sea posible, conservan además la referencia al archivo y a la ubicación de origen. Si se elimina el archivo, estos elementos permanecen asociados al libro, aunque la ubicación original podría dejar de estar disponible.
 
 ### 5.1 Reglas aprobadas de progreso
 
