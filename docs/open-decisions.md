@@ -11,39 +11,44 @@ Este documento reúne cuestiones que todavía no tienen una respuesta aprobada. 
 ## 2. Lectura
 
 - **DEC-04 — Página leída:** definir cómo se contabiliza una página en PDF y EPUB, especialmente tras saltos, cambios de tamaño de letra o reanudaciones.
-- **DEC-05 — Lectura por voz:** definir controles de voz, selección de motor y mensajes cuando no haya voz compatible u offline.
-- **DEC-06 — Archivos y ediciones:** decidir si una ficha puede asociar varios archivos o ediciones de un mismo libro.
+- **DEC-05 — Paginación EPUB:** investigar cómo conservar una paginación lógica estable independiente del tamaño de letra, tomando UB Reader como referencia. Evaluar el uso de referencias originales cuando el EPUB las incluya y alternativas de paginación virtual cuando no las incluya.
+- **DEC-06 — Archivos y ediciones:** decidir si una obra puede asociar varios archivos o ediciones.
 - **DEC-07 — Compatibilidad:** establecer variantes de PDF/EPUB y casos de prueba que se soportarán.
 
-## 3. Estadísticas y relecturas
+## 3. Estadísticas e historial
 
-- **DEC-08 — Métricas:** definir fórmulas para rachas, totales mensuales/anuales, preferencias y tendencias.
+Las reglas semánticas principales ya están aprobadas y se encuentran en `docs/features/reading-statistics.md`. Quedan por precisar:
+
+- **DEC-08 — Rachas:** definir el flujo para registrar actividad de lectura realizada fuera de la aplicación, los días sin actividad y el tratamiento de zonas horarias/cambios de fecha.
 - **DEC-09 — Datos aproximados:** definir cómo se muestran y computan períodos o años sin fecha exacta.
-- **DEC-10 — Relecturas:** definir tratamiento de relecturas incompletas, pausadas y métricas específicas por relectura.
-- **DEC-11 — Sesiones:** decidir si se registrarán tiempo de lectura, duración de sesión u otros datos; no asumirlos mientras no se aprueben.
+- **DEC-10 — Distribución de géneros:** definir cómo presentar distribuciones cuando una obra tiene género principal y géneros secundarios, sin contar la misma obra varias veces.
+- **DEC-11 — Relecturas por período:** definir la presentación de relecturas completadas en los totales por período, manteniéndolas separadas del conteo de obras únicas.
 
 ## 4. Eliminación y respaldo
 
-- **DEC-12 — Eliminar ficha:** especificar qué ocurre con frases, notas, marcadores, eventos, relecturas y estadísticas al eliminar una ficha.
-- **DEC-13 — Papelera:** decidir cómo se restaura una ficha o archivo y qué ocurre cuando expira el plazo de 30 días.
-- **DEC-14 — Copias de seguridad:** definir formato, ubicación, frecuencia, inclusión de archivos y restauración.
-- **DEC-15 — Protección:** definir cifrado, protección de copias y controles de acceso a nivel del dispositivo.
+- **DEC-12 — Papelera y restauración:** definir el comportamiento de restauración y expiración para archivos y fichas, respetando que son elementos independientes y que la ficha no es propietaria de los datos del libro.
+- **DEC-13 — Copias de seguridad:** definir formato, ubicación, frecuencia, inclusión de archivos y restauración.
+- **DEC-14 — Protección:** definir cifrado, protección de copias y controles de acceso a nivel del dispositivo.
 
-## 5. Escritura y publicaciones
+## 5. Escritura y publicaciones (versiones posteriores)
 
-- **DEC-16 — Editor:** determinar funciones necesarias del editor de textos en la primera versión.
-- **DEC-17 — Proyectos:** definir estructura de proyectos, capítulos y documentos auxiliares.
-- **DEC-18 — Exportación de escritura:** definir formatos disponibles.
-- **DEC-19 — Plantillas sociales:** definir dimensiones, formatos, tipografías, plantillas y limitaciones de exportación.
-- **DEC-20 — Derechos de autor:** definir reglas de uso de portadas, imágenes y fragmentos de obras al generar publicaciones.
+- **DEC-15 — Editor:** determinar funciones necesarias del editor de textos cuando se planifique el módulo de escritura.
+- **DEC-16 — Proyectos:** definir estructura de proyectos, capítulos y documentos auxiliares.
+- **DEC-17 — Exportación de escritura:** definir formatos disponibles.
+- **DEC-18 — Plantillas sociales:** definir dimensiones, formatos, tipografías, plantillas y limitaciones de exportación.
+- **DEC-19 — Derechos de autor:** definir reglas de uso de portadas, imágenes y fragmentos de obras al generar publicaciones.
 
-## 6. UX y accesibilidad
+## 6. Exportación de fichas y estadísticas (MVP)
+
+- **DEC-20 — Plantillas y formatos:** definir dimensiones, formatos de imagen, campos opcionales, plantillas y calidad de exportación.
+
+## 7. UX y accesibilidad
 
 - **DEC-21 — Mapa de navegación:** definir pantallas y rutas completas.
 - **DEC-22 — Identidad visual:** elegir paleta, tipografías, iconos y logotipo.
 - **DEC-23 — Accesibilidad:** definir criterios verificables de contraste, texto escalable, accesibilidad del lector y navegación asistida.
 
-## 7. Tecnología
+## 8. Tecnología
 
 - **DEC-24 — Lenguaje y framework:** no seleccionados.
 - **DEC-25 — Base de datos:** no seleccionada.
@@ -51,7 +56,7 @@ Este documento reúne cuestiones que todavía no tienen una respuesta aprobada. 
 - **DEC-27 — Seguridad y persistencia:** decisiones técnicas pendientes de evaluación.
 - **DEC-28 — Dispositivos objetivo:** definir versiones mínimas de Android y dispositivos de referencia para pruebas.
 
-## 8. Regla para cerrar una decisión
+## 9. Regla para cerrar una decisión
 
 Cada decisión importante deberá registrar:
 1. Contexto y necesidad.
