@@ -1,0 +1,412 @@
+# Plan de desarrollo por Sprints
+
+> **Estado:** planificación inicial propuesta.  
+> **Repositorio:** Leidy-Book.  
+> **Base:** visión, requisitos funcionales y no funcionales, documentos de módulos, conceptos de datos, UX, hoja de ruta y decisiones pendientes.
+
+Este plan convierte la hoja de ruta funcional en una secuencia de trabajo ejecutable. No sustituye los requisitos del producto ni convierte decisiones pendientes en decisiones aprobadas. Las estimaciones son orientativas y deberán revisarse cuando se conozcan el stack, los motores PDF/EPUB, los dispositivos objetivo y los resultados de las pruebas de concepto.
+
+## 1. Capacidad y calendario de referencia
+
+- **Jornada:** 4 horas y 30 minutos de trabajo efectivo.
+- **Sprint:** 5 días laborables.
+- **Capacidad por Sprint:** 22,5 horas.
+- **Plan base:** 19 Sprints (Sprint 0 a Sprint 18), 95 días laborables y 427,5 horas.
+- **Reserva recomendada:** añadir un 20–30 % para aprendizaje, integración, compatibilidad, defectos y riesgos. La previsión ajustada sería aproximadamente 513–556 horas.
+
+No se asignan fechas de calendario: el plan se expresa en días de trabajo y debe adaptarse a la disponibilidad real.
+
+### Distribución diaria recomendada
+
+| Actividad | Tiempo |
+|---|---:|
+| Revisar objetivo, contexto y plan del día | 15 min |
+| Desarrollo o tarea principal | 3 h |
+| Pruebas y comprobaciones | 1 h |
+| Documentar avances y actualizar GitHub | 15 min |
+| **Total** | **4 h 30 min** |
+
+La distribución es una guía. Si una tarea exige más pruebas, se debe reducir el alcance de implementación del día, no omitir la validación.
+
+## 2. Etapas y objetivos
+
+| Etapa | Sprints | Capacidad | Resultado |
+|---|---:|---:|---|
+| Preparación | 0–1 | 45 h | Especificaciones críticas cerradas, tecnologías evaluadas y arquitectura aprobada. |
+| Núcleo: lectura y estadísticas | 2–13 | 270 h | Biblioteca, lectores PDF/EPUB, anotaciones, diario, estadísticas, respaldo y MVP validado. |
+| Escritura y publicaciones | 14–17 | 90 h | Notas, proyectos de escritura y taller de publicaciones. |
+| Validación y lanzamiento | 18 | 22,5 h | Integración, pruebas finales y compilación candidata. |
+| **Total** | **0–18** | **427,5 h** | **Primera versión completa prevista.** |
+
+La primera entrega de valor es el MVP de lectura y estadísticas al terminar el Sprint 13. Las funcionalidades de escritura y publicaciones no deben retrasar ese hito.
+
+---
+
+# 3. Backlog por Sprint y por día
+
+## Etapa 0 — Preparación
+
+### Sprint 0 — Cierre de especificaciones del producto
+
+**Objetivo:** convertir los requisitos existentes en reglas y criterios de aceptación suficientes para diseñar e implementar el MVP.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Revisar visión y alcance. Clasificar funcionalidades del MVP, posteriores y fuera de alcance. Identificar contradicciones y dependencias entre documentos. |
+| 2 | Precisar reglas de lectura: progreso, página leída, saltos, reanudación, PDF, EPUB y marcadores. Registrar lo que dependa de pruebas técnicas. |
+| 3 | Precisar el modelo conceptual: ficha, archivo, procedencia, evento de lectura, primera lectura, relectura y fechas exactas o aproximadas. |
+| 4 | Cerrar reglas funcionales de eliminación de archivo y ficha, relaciones de datos, papelera, restauración, respaldo y privacidad. |
+| 5 | Elaborar criterios de aceptación del MVP, flujos principales y mapa inicial de navegación. Actualizar decisiones pendientes y referencias cruzadas. |
+
+**Entregables:** especificación del MVP revisada, criterios de aceptación, flujos principales y decisiones pendientes priorizadas.
+
+**Criterio de salida:** no quedan contradicciones críticas en los flujos de importar, leer, registrar, consultar, eliminar y recuperar información. Las cuestiones que necesiten evidencia técnica permanecen explícitamente abiertas.
+
+### Sprint 1 — Evaluación tecnológica y arquitectura
+
+**Objetivo:** seleccionar tecnologías con evidencia y documentar sus consecuencias.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Definir criterios para comparar alternativas Android: rendimiento, mantenimiento, curva de aprendizaje, accesibilidad, ecosistema y compatibilidad. |
+| 2 | Crear pruebas de concepto para abrir y navegar PDF; evaluar documentos grandes y uso de memoria. |
+| 3 | Evaluar motores EPUB, selección de texto, persistencia de posición, TTS, importación y exportación. |
+| 4 | Comparar almacenamiento local, arquitectura, estrategia offline, seguridad, respaldo y restauración. |
+| 5 | Documentar alternativas, resultados, riesgos y recomendación. Aprobar el stack y registrar decisiones arquitectónicas (ADR). |
+
+**Entregables:** stack aprobado, arquitectura inicial, resultados de pruebas de concepto y ADR.
+
+**Criterio de salida:** las tecnologías críticas han sido probadas; las decisiones no se basan únicamente en popularidad o preferencia.
+
+---
+
+## Etapa 1 — Lectura y estadísticas
+
+### Sprint 2 — Configuración y estructura inicial
+
+**Objetivo:** crear una base Android compilable y mantenible.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Crear el proyecto, configurar SDK, herramientas, dependencias y compilación local. |
+| 2 | Establecer estructura de módulos y capas, convenciones y manejo de errores. |
+| 3 | Implementar navegación base, menú lateral y destinos principales. |
+| 4 | Crear componentes visuales iniciales, tema claro y oscuro y recursos en español. |
+| 5 | Configurar pruebas, análisis estático y flujo de compilación. Generar e instalar una primera compilación. |
+
+**Entregable:** aplicación instalable con navegación inicial y herramientas de calidad configuradas.
+
+### Sprint 3 — Modelo de datos y persistencia local
+
+**Objetivo:** implementar el núcleo de datos sin confundir la obra con su archivo digital.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Implementar entidades y operaciones de ficha bibliográfica y metadatos. |
+| 2 | Implementar persistencia local y repositorios/servicios de acceso a datos. |
+| 3 | Modelar archivos, procedencia, estados, eventos de lectura y relecturas. |
+| 4 | Modelar frases, notas, marcadores y relaciones con la ficha; gestionar referencias a archivos. |
+| 5 | Probar creación, edición, consulta, persistencia tras reinicio e integridad de relaciones. |
+
+**Entregable:** capa de datos local probada.
+
+### Sprint 4 — Biblioteca e importación
+
+**Objetivo:** importar y organizar libros.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Implementar selección e importación de archivos PDF y EPUB mediante mecanismos compatibles con Android. |
+| 2 | Implementar creación y edición de fichas, con metadatos mínimos y opcionales. |
+| 3 | Crear listado de biblioteca y vistas de libro. |
+| 4 | Implementar búsqueda por título/autor y ordenación por título, autor y fecha de incorporación, ascendente y descendente. |
+| 5 | Implementar estados de lectura en biblioteca y probar archivos no disponibles, duplicados y persistencia de fichas. |
+
+**Entregable:** biblioteca local funcional.
+
+### Sprint 5 — Lector PDF
+
+**Objetivo:** ofrecer lectura PDF estable y eficiente.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Integrar el motor PDF seleccionado y abrir documentos desde la biblioteca. |
+| 2 | Implementar desplazamiento vertical y horizontal y navegación por páginas. |
+| 3 | Implementar zoom y persistencia/restauración de la posición de lectura. |
+| 4 | Optimizar carga visible, preparación de contenido cercano, saltos bajo demanda y liberación de recursos. |
+| 5 | Probar documentos extensos, páginas apaisadas, archivos dañados o incompatibles y PDF escaneados. |
+
+**Entregable:** lector PDF funcional y con pruebas de rendimiento iniciales.
+
+**Límite:** OCR no forma parte de la primera versión. Un PDF escaneado puede visualizarse sin que su texto sea seleccionable.
+
+### Sprint 6 — Lector EPUB
+
+**Objetivo:** implementar lectura EPUB adaptable.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Integrar el motor EPUB y abrir libros importados. |
+| 2 | Implementar redistribución y ajuste de tamaño de letra. |
+| 3 | Implementar navegación por capítulos y recuperación de posición. |
+| 4 | Implementar animaciones de cambio de página y preferencias visuales acordadas. |
+| 5 | Probar EPUB con distintas estructuras, imágenes, capítulos y casos incompatibles. Documentar límites del motor. |
+
+**Entregable:** lector EPUB funcional y probado con un conjunto representativo de archivos.
+
+### Sprint 7 — Herramientas del lector
+
+**Objetivo:** incorporar selección, anotaciones y herramientas de apoyo.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Implementar selección de texto y menú contextual en los formatos donde sea compatible. |
+| 2 | Implementar guardado y edición de frases y notas vinculadas a libro y ubicación. |
+| 3 | Implementar resaltados, colores configurables con nombres y marcadores personales. |
+| 4 | Integrar lectura en voz alta mediante TTS de Android y estados de disponibilidad/errores. |
+| 5 | Probar herramientas en PDF y EPUB, verificando persistencia y diferencias entre motores. |
+
+**Entregable:** herramientas de lectura integradas.
+
+**Criterio:** no asumir que ambos formatos ofrecen idénticas capacidades de selección o ubicación. Informar correctamente cuando una función no esté disponible.
+
+### Sprint 8 — Seguimiento de lecturas y relecturas
+
+**Objetivo:** registrar la actividad de lectura con confirmaciones explícitas.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Implementar eventos de lectura y su asociación con una ficha. |
+| 2 | Implementar medición del progreso y la regla de cinco páginas conforme a las definiciones aprobadas. |
+| 3 | Implementar pregunta para iniciar registro al alcanzar el umbral; solo iniciar tras confirmación. |
+| 4 | Implementar estados Pendiente, Leyendo, En pausa, Abandonado y Leído, conservando progreso e historial. |
+| 5 | Implementar registros históricos, fechas exactas/aproximadas y relecturas independientes. Probar casos límite. |
+
+**Entregable:** seguimiento de lectura y relecturas.
+
+**Criterios:** llegar al final del archivo no marca automáticamente el libro como leído; se requiere confirmación. Una relectura no crea otra ficha ni incrementa libros únicos terminados.
+
+### Sprint 9 — Fichas literarias y estadísticas
+
+**Objetivo:** implementar el diario literario y sus métricas.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Implementar ficha literaria con título, autor, fechas, calificación, género, frases y sinopsis. |
+| 2 | Implementar conteos de libros únicos, primeras lecturas y relecturas según las reglas acordadas. |
+| 3 | Implementar vistas y agregaciones mensuales y anuales. |
+| 4 | Implementar análisis por géneros, autores, preferencias y rachas, usando fórmulas documentadas. |
+| 5 | Probar fechas aproximadas, registros retrospectivos, períodos sin actividad y consistencia de resultados. |
+
+**Entregable:** fichas y estadísticas funcionales.
+
+**Criterio:** no presentar precisión falsa cuando los datos históricos no permiten calcular una métrica con exactitud.
+
+### Sprint 10 — Exportación de fichas y estadísticas
+
+**Objetivo:** generar imágenes que puedan guardarse y compartirse.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Definir plantillas, dimensiones, campos y reglas de presentación para fichas. |
+| 2 | Implementar generación de imágenes de fichas con título y autor identificativos. |
+| 3 | Implementar plantillas de estadísticas mensuales y anuales. |
+| 4 | Implementar guardado en galería y compartir mediante mecanismos del dispositivo. |
+| 5 | Probar calidad, legibilidad, dimensiones, permisos y errores de exportación. |
+
+**Entregable:** exportación de fichas y estadísticas como imágenes.
+
+### Sprint 11 — Eliminación y papelera
+
+**Objetivo:** eliminar y recuperar información sin romper relaciones.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Implementar por separado eliminación de archivo digital y eliminación de ficha. |
+| 2 | Implementar papelera y estados de elementos eliminados. |
+| 3 | Implementar restauración con sus relaciones y datos asociados. |
+| 4 | Implementar expiración y eliminación definitiva al cumplirse 30 días, según política aprobada. |
+| 5 | Probar eliminación/restauración de fichas, archivos, notas, frases, marcadores y eventos. |
+
+**Entregable:** papelera y reglas de eliminación verificadas.
+
+### Sprint 12 — Copias de seguridad y recuperación
+
+**Objetivo:** proteger los datos personales frente a pérdidas.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Definir formato, alcance, ubicación y protección de copias según decisiones aprobadas. |
+| 2 | Implementar creación y exportación de copias. |
+| 3 | Implementar restauración y validación de integridad. |
+| 4 | Gestionar interrupciones, errores, espacio insuficiente y copias inválidas. |
+| 5 | Probar respaldo/restauración, privacidad y funcionamiento sin conexión. Documentar el procedimiento. |
+
+**Entregable:** respaldo y restauración probados.
+
+### Sprint 13 — Validación del MVP de lectura y estadísticas
+
+**Objetivo:** validar el recorrido principal antes de ampliar el producto.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Probar el flujo completo de importar, abrir, leer, cerrar y reanudar PDF/EPUB. |
+| 2 | Probar anotaciones, marcadores, progreso, estados, fichas y relecturas. |
+| 3 | Probar estadísticas, fechas, exportación y papelera. |
+| 4 | Probar offline, rendimiento, documentos grandes, interrupciones y recuperación. |
+| 5 | Corregir defectos prioritarios, ejecutar regresión y preparar una versión candidata del MVP. |
+
+**Entregable/hito:** MVP de lectura y estadísticas utilizable y validado. La lista de defectos conocidos y los límites de compatibilidad deben quedar documentados.
+
+---
+
+## Etapa 2 — Escritura y publicaciones
+
+### Sprint 14 — Notas personales
+
+**Objetivo:** incorporar notas independientes y organizables.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Definir e implementar el modelo de notas y su persistencia. |
+| 2 | Implementar creación, consulta, edición y eliminación de notas. |
+| 3 | Implementar organización por carpetas o temas según la decisión de producto. |
+| 4 | Implementar búsqueda y ordenación acordadas. |
+| 5 | Probar persistencia, uso offline y asociación opcional con libros si fue aprobada. |
+
+**Entregable:** módulo de notas personales.
+
+### Sprint 15 — Proyectos de escritura
+
+**Objetivo:** permitir desarrollar textos extensos organizados en proyectos.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Implementar creación, edición y gestión de proyectos. |
+| 2 | Implementar estructura y ordenación de capítulos. |
+| 3 | Implementar borradores y editor con las funciones mínimas aprobadas. |
+| 4 | Implementar guardado automático, indicador de estado y recuperación de escritura interrumpida. |
+| 5 | Probar documentos extensos, cierres inesperados, recuperación y funcionamiento offline. |
+
+**Entregable:** espacio de proyectos de escritura.
+
+**Límite:** el historial avanzado de versiones, comparación de revisiones y colaboración no se incorporan sin una nueva decisión de alcance.
+
+### Sprint 16 — Taller de publicaciones
+
+**Objetivo:** crear y organizar borradores literarios.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Implementar modelo, creación y persistencia de publicaciones en borrador. |
+| 2 | Implementar tipos reseña, cita y reflexión. |
+| 3 | Implementar estructura y edición de carruseles. |
+| 4 | Implementar organización temática y recuperación de borradores. |
+| 5 | Integrar reutilización opcional de contenido propio de fichas/frases y probar el flujo offline. |
+
+**Entregable:** taller de publicaciones con borradores organizados.
+
+### Sprint 17 — Diseño y exportación de publicaciones
+
+**Objetivo:** convertir borradores en piezas visuales exportables.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Cerrar formatos, dimensiones, calidad y restricciones de exportación para los destinos previstos. |
+| 2 | Implementar plantillas y controles básicos de diseño. |
+| 3 | Implementar composición y previsualización de carruseles. |
+| 4 | Implementar incorporación de imágenes y elementos visuales, con controles sobre derechos de uso. |
+| 5 | Implementar exportación y compartir mediante el dispositivo; probar calidad y compatibilidad. |
+
+**Entregable:** publicaciones exportables para compartir manualmente.
+
+**Límite:** no se implementa publicación automática ni programación de publicaciones en redes.
+
+---
+
+## Sprint 18 — Integración, validación y lanzamiento
+
+**Objetivo:** comprobar la aplicación completa como un único producto.
+
+| Día | Trabajo previsto |
+|---|---|
+| 1 | Ejecutar pruebas de recorridos completos entre biblioteca, lectura, estadísticas, notas, proyectos y publicaciones. |
+| 2 | Verificar el funcionamiento offline de todas las funciones esenciales y detectar dependencias de red accidentales. |
+| 3 | Revisar permisos, privacidad, persistencia, respaldo, restauración y recuperación ante fallos. |
+| 4 | Revisar rendimiento, accesibilidad, temas, escalado de texto, pantallas pequeñas y corregir defectos prioritarios. |
+| 5 | Generar y probar la compilación final candidata, documentar instalación/uso, limitaciones y versión. |
+
+**Entregable:** versión completa candidata a distribución, con documentación y defectos conocidos registrados.
+
+---
+
+# 4. Criterios generales de finalización
+
+Una tarea no se considera terminada solo porque el código esté escrito. Debe cumplir, según corresponda, lo siguiente:
+
+1. Implementación integrada en la arquitectura acordada.
+2. Validaciones y estados de error contemplados.
+3. Persistencia comprobada cuando la función maneje datos.
+4. Funcionamiento offline verificado cuando sea requisito.
+5. Pruebas automatizadas o manuales documentadas.
+6. Sin regresiones conocidas en las funciones relacionadas.
+7. Documentación actualizada si cambia un comportamiento o una decisión.
+8. Cambios confirmados en GitHub con un mensaje de commit descriptivo.
+
+## 5. Gestión en GitHub
+
+Se recomienda representar cada Sprint como un **Milestone** y cada unidad de trabajo verificable como un **Issue**.
+
+Convención sugerida:
+
+- Milestones: `Sprint 00 — Cierre de especificaciones`, `Sprint 01 — Evaluación tecnológica`, etc.
+- Issues: `[S00-D1] Revisar alcance del MVP`, `[S04-D1] Implementar importación PDF/EPUB`, etc.
+- Etiquetas: `area:reader`, `area:library`, `area:statistics`, `area:writing`, `area:publishing`, `type:testing`, `type:documentation`, `priority:high`, `blocked`.
+
+No es obligatorio crear todos los Issues desde el primer día. Conviene crear el Milestone y el backlog detallado del Sprint próximo, refinar las tareas siguientes cuando haya evidencia y evitar que un plan rígido perpetúe estimaciones que ya no son realistas.
+
+### Revisión al cierre de cada Sprint
+
+- ¿Se cumplió el objetivo y qué evidencia lo demuestra?
+- ¿Qué tareas quedaron incompletas y por qué?
+- ¿Qué defectos o riesgos aparecieron?
+- ¿Qué cambió en las estimaciones?
+- ¿Qué decisiones deben documentarse?
+- ¿Está el incremento integrado y probado?
+
+## 6. Riesgos y dependencias que pueden modificar la estimación
+
+- **Compatibilidad PDF/EPUB:** los motores pueden diferir en selección de texto, ubicación, navegación y memoria. Las pruebas de concepto del Sprint 1 son una dependencia crítica.
+- **Regla de cinco páginas:** debe definirse de forma coherente entre PDF y EPUB, especialmente con saltos, cambios de tamaño de letra y reanudaciones.
+- **Respaldo y restauración:** el alcance de archivos digitales frente a metadatos y anotaciones debe estar decidido antes de cerrar el diseño.
+- **Fechas aproximadas y rachas:** no se deben inventar fechas para completar estadísticas.
+- **TTS:** depende del motor y de las voces disponibles en el dispositivo.
+- **Accesibilidad y dispositivos:** los objetivos mínimos y dispositivos de referencia afectan las pruebas y los umbrales de rendimiento.
+- **Diseño de publicaciones:** dimensiones, tipografías, plantillas y derechos de autor deben especificarse antes de completar la exportación.
+
+## 7. Fuera del alcance de esta planificación
+
+- OCR integrado para PDF escaneados.
+- Publicación o programación automática en redes sociales.
+- Sincronización entre dispositivos, salvo que se apruebe posteriormente.
+- Cuentas, perfiles y colaboración multiusuario.
+- Historial avanzado de versiones de escritura.
+- PWA: no forma parte del alcance Android documentado.
+
+## 8. Relación con la documentación del producto
+
+Este plan debe leerse junto con:
+
+- [Visión y alcance](../product/vision-and-scope.md)
+- [Requisitos funcionales](../requirements/functional-requirements.md)
+- [Requisitos no funcionales](../requirements/non-functional-requirements.md)
+- [Lectura y biblioteca](../features/reading-and-library.md)
+- [Estadísticas y diario](../features/reading-statistics.md)
+- [Espacio de escritura](../features/writing.md)
+- [Taller de publicaciones](../features/publication-workspace.md)
+- [Conceptos y relaciones de datos](../architecture/product-data-concepts.md)
+- [Navegación y lenguaje visual](../ux/navigation-and-visual-language.md)
+- [Hoja de ruta](../roadmap.md)
+- [Decisiones pendientes](../open-decisions.md)
+
+**Regla de mantenimiento:** si cambia un requisito aprobado, una decisión técnica o el alcance, actualizar primero el documento responsable y después este plan. Las propuestas y decisiones pendientes no deben tratarse como compromisos implementables.
