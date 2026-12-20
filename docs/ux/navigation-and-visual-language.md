@@ -22,7 +22,11 @@ Decisiones aprobadas:
 - Tema claro y tema oscuro.
 - Idioma inicial español.
 
-La distribución exacta de accesos, acciones, pantallas y navegación secundaria sigue pendiente.
+El mapa inicial aprobado para el MVP contiene Biblioteca, Estadísticas, Historial, Papelera y Ajustes. La distribución detallada de pantallas, acciones y navegación secundaria sigue pendiente.
+
+Las áreas de Escritura y Preparación de publicaciones corresponden a versiones posteriores. Pueden mostrarse identificadas claramente como «Próximamente», sin presentarlas como destinos funcionales ni permitir operaciones que todavía no estén implementadas.
+
+La búsqueda inicial del MVP se limita a la biblioteca y permite localizar libros por título o autor. La búsqueda global de otros contenidos queda fuera del alcance inicial.
 
 ## 4. Metáfora lunar
 
@@ -52,7 +56,14 @@ La metáfora debe orientar la experiencia, no convertir la aplicación en una ap
 - No utilizar la metáfora lunar como sustituto de información funcional importante.
 - Tener en cuenta pantallas pequeñas y uso con una sola mano, pendiente de validación.
 
-## 7. Pendientes de diseño
+## 7. Decisiones de navegación aprobadas para el MVP
+
+- Áreas principales: Biblioteca, Estadísticas, Historial, Papelera y Ajustes.
+- Escritura y Preparación de publicaciones: áreas futuras, visibles únicamente con una indicación inequívoca de «Próximamente»; no son funciones disponibles del MVP.
+- Búsqueda: limitada a libros de la biblioteca, por título y autor.
+- El mapa es una organización inicial de áreas, no un diseño definitivo de pantallas, rutas o componentes.
+
+## 8. Pendientes de diseño
 
 - Estructura final de estanterías, filtros y listas.
 - Mapa de navegación completo.
