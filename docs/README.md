@@ -8,6 +8,7 @@ Esta carpeta contiene la documentación de producto y funcional del proyecto. Le
 |---|---|
 | [Visión y alcance](product/vision-and-scope.md) | Propósito, áreas, principios y límites. |
 | [Requisitos funcionales](requirements/functional-requirements.md) | Capacidades y reglas del producto. |
+| [Criterios de aceptación](requirements/acceptance-criteria.md) | Nueve flujos principales y criterios verificables del MVP. |
 | [Requisitos no funcionales](requirements/non-functional-requirements.md) | Offline, rendimiento, privacidad, recuperación y almacenamiento. |
 | [Lectura y biblioteca](features/reading-and-library.md) | Importación, biblioteca, lector PDF/EPUB, selección de texto y marcadores. |
 | [Estadísticas y diario](features/reading-statistics.md) | Actividad, estados, fichas, estadísticas y relecturas. |
