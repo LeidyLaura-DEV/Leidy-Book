@@ -38,8 +38,8 @@ Detalles: [Lectura y biblioteca](../features/reading-and-library.md).
 | RF-EST-02 | Registrar libros leídos con anterioridad o en papel, Wattpad u otra plataforma. | MVP |
 | RF-EST-03 | Indicar procedencia de cada experiencia de lectura: físico, Wattpad, PDF, EPUB u otra. | MVP |
 | RF-EST-04 | Usar estados Pendiente, Leyendo, En pausa, Abandonado y Leído. | MVP |
-| RF-EST-05 | Al alcanzar cinco páginas leídas, preguntar si se desea iniciar el registro; iniciarlo solo tras confirmación. | MVP; definición de página leída pendiente |
-| RF-EST-06 | Al llegar al final, preguntar si se terminó; requerir confirmación para marcar Leído. | MVP |
+| RF-EST-05 | Al alcanzar cinco páginas leídas, preguntar si se desea iniciar el registro; iniciarlo solo tras confirmación. Si se rechaza, volver a preguntar tras diez páginas adicionales y permitir inicio manual. | MVP |
+| RF-EST-06 | Al llegar al final, preguntar si se terminó; requerir confirmación para marcar Leído. La última página se contabiliza como leída únicamente cuando se confirma la finalización. | MVP |
 | RF-EST-07 | Incluir en la ficha título, autor, fechas, calificación de 1 a 10, género predominante, frases y sinopsis. | MVP |
 | RF-EST-08 | Permitir editar frases guardadas y sinopsis. | MVP |
 | RF-EST-09 | Registrar fechas históricas exactas o aproximadas. | MVP |
@@ -47,9 +47,9 @@ Detalles: [Lectura y biblioteca](../features/reading-and-library.md).
 | RF-EST-11 | Mostrar estadísticas mensuales y anuales, rachas, preferencias, géneros y autores. | MVP; reglas de cálculo definidas en este documento |
 | RF-EST-12 | Exportar fichas literarias como imágenes a la galería. | MVP |
 | RF-EST-13 | Exportar estadísticas como imágenes. | MVP; plantillas y formatos visuales pendientes |
-| RF-EST-14 | Ofrecer una sección de historial cronológico independiente de la sección de estadísticas. | MVP |
+| RF-EST-14 | Ofrecer una sección de historial cronológico independiente de la sección de estadísticas. | MVP |\n| RF-EST-15 | Mantener páginas lógicas estables como referencia principal del progreso; contabilizar una página al llegar a su final y avanzar, sin contar saltos intermedios ni duplicar páginas releídas dentro del mismo registro. | MVP |\n| RF-EST-16 | Conservar automáticamente la posición y el progreso; al pausar o abandonar, mantener progreso e historial y permitir continuar el registro anterior o iniciar una relectura independiente. | MVP |\n| RF-EST-17 | No contabilizar sesiones ni tiempo efectivo de lectura en el MVP. | MVP |
 
-### 3.1 Reglas estadísticas aprobadas
+### 3.1 Reglas de seguimiento de lectura aprobadas\n\n1. Las páginas lógicas estables son la referencia principal del progreso. En PDF se utiliza la paginación del documento; en EPUB se aprovechan referencias originales cuando existan y se investigará paginación virtual estable cuando no existan.\n2. Una página cuenta como leída cuando se llega a su final y se avanza a la siguiente. Los saltos no contabilizan automáticamente páginas intermedias.\n3. Retroceder y releer una página no incrementa el número de páginas únicas dentro del mismo registro.\n4. Al completar cinco páginas, se pregunta si se desea iniciar el registro. Si se acepta, se incluyen esas cinco páginas. Si se rechaza, se vuelve a preguntar tras diez páginas adicionales; también se permite iniciar manualmente.\n5. Al llegar al final técnico del archivo se solicita confirmación. La última página se contabiliza como leída si se confirma que el libro se terminó. Sin confirmación, el libro no pasa a Leído.\n6. El progreso y la posición se conservan automáticamente. Pausar o abandonar no elimina el progreso ni el historial. Al regresar a un libro abandonado se puede continuar el registro anterior o crear una relectura independiente.\n7. No se contabilizan sesiones ni tiempo efectivo de lectura en el MVP. La duración estadística aprobada sigue siendo la diferencia en días naturales entre inicio y finalización.\n\n## 3.2 Reglas estadísticas aprobadas
 
 1. Los libros terminados se asignan al período según su **fecha de finalización**.
 2. Una obra cuenta una sola vez en el total de libros únicos terminados, aunque tenga varias experiencias de lectura.
