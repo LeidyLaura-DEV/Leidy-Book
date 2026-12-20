@@ -1,0 +1,1 @@
+docs: specify reading statistics and diary
