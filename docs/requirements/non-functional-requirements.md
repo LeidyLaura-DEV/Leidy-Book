@@ -32,9 +32,10 @@ No se han fijado umbrales en milisegundos, memoria máxima ni tamaño de instala
 
 - **RNF-14 — Guardado automático:** el contenido escrito debe guardarse automáticamente.
 - **RNF-15 — Recuperación:** reducir pérdidas ante interrupciones, cierres forzados o falta de energía.
-- **RNF-16 — Copias de seguridad:** ofrecer una forma de respaldar y restaurar los datos.
-- **RNF-17 — Papelera:** los elementos enviados a papelera serán recuperables durante 30 días, conforme a las reglas funcionales.
-- **RNF-18 — Integridad:** mantener coherentes las relaciones entre fichas, archivos, notas, frases, marcadores y estadísticas al eliminar o restaurar información.
+- **RNF-16 — Copias de seguridad:** ofrecer copias manuales y automáticas, guardadas localmente, con frecuencia automática configurable y protección reforzada. Las copias incluyen datos de la aplicación y excluyen los archivos PDF/EPUB importados.
+- **RNF-17 — Papelera:** los libros, fichas y archivos enviados a la papelera única serán recuperables durante 30 días naturales desde su eliminación; también se permite el vaciado manual.
+- **RNF-18 — Integridad:** mantener coherentes las relaciones entre libros, fichas, archivos, registros, frases, marcadores y estadísticas al eliminar o restaurar información. Los conflictos deben revisarse antes de completar la restauración; no se reemplaza información automáticamente.
+- **RNF-18A — Historial de elementos eliminados:** los elementos en papelera continúan incluidos en estadísticas e historial, diferenciados de los elementos activos.
 
 ## 6. Privacidad y seguridad
 
@@ -43,7 +44,7 @@ No se han fijado umbrales en milisegundos, memoria máxima ni tamaño de instala
 - **RNF-21 — Transparencia:** explicar qué información se guarda y qué contiene una copia de seguridad.
 - **RNF-22 — Permisos mínimos:** la implementación solicitará solo permisos necesarios para importar, leer, exportar o respaldar información.
 
-Cifrado, protección de copias, gestión de claves y posible inclusión de datos en servicios externos siguen pendientes de decisión técnica.
+El mecanismo técnico de protección reforzada, el cifrado y la gestión de claves siguen pendientes de decisión técnica. La posibilidad de exportar las copias a otra ubicación también queda pendiente de evaluación. El almacenamiento local no protege frente a pérdida, robo o avería del dispositivo.
 
 ## 7. Experiencia y accesibilidad
 
