@@ -143,4 +143,19 @@ Detalles: [Taller de publicaciones](../features/publication-workspace.md).
 
 ## 8. Criterios generales de aceptación
 
-La presencia de una funcionalidad en esta lista no significa que esté completamente especificada. Antes de cerrar su diseño deben definirse, según corresponda, sus flujos, estados alternativos, validaciones, errores, persistencia, comportamiento offline y criterios verificables.
+Los criterios de aceptación del MVP se documentarán con nivel detallado. Para cada flujo y capacidad relevante deben indicar, según corresponda:
+
+- Condiciones previas y datos necesarios.
+- Acción o secuencia que realiza la persona.
+- Resultado observable esperado.
+- Estados alternativos, cancelaciones y decisiones de confirmación.
+- Validaciones, errores y conflictos que deben comunicarse.
+- Persistencia de datos y recuperación tras interrupciones.
+- Comportamiento sin conexión cuando la función forme parte del uso offline-first.
+- Condiciones verificables para determinar si el flujo se completó correctamente.
+
+Los criterios describen el comportamiento del producto, no una solución técnica. Las decisiones técnicas pendientes —por ejemplo, paginación virtual EPUB, formato de copias y mecanismo de protección— no deben darse por resueltas mediante estos criterios.
+
+Los nueve flujos principales que deben quedar cubiertos son: importar o registrar un libro (`import`); abrir, leer y reanudar (`reading`); iniciar y gestionar experiencias de lectura (`tracking`); utilizar frases, resaltados y marcadores (`tools`); finalizar y valorar (`finish`); consultar y buscar en biblioteca (`library`); eliminar y restaurar (`trash`); crear y recuperar copias (`backup`); consultar estadísticas e historial (`stats`).
+
+La descripción operativa y sus criterios verificables se mantienen en [Criterios de aceptación y flujos del MVP](acceptance-criteria.md).
