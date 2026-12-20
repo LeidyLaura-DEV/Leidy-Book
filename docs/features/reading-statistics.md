@@ -1,14 +1,18 @@
-# Estadísticas y diario de lectura
+# Estadísticas e historial de lectura
 
 ## 1. Objetivo
 
-Este módulo registra la relación de la persona con los libros, el progreso de lectura y su historial. Debe representar tanto libros gestionados desde la aplicación como lecturas anteriores o realizadas en otros soportes.
+Este módulo registra la relación de la persona con los libros, el progreso y las experiencias de lectura. Debe representar tanto libros gestionados desde la aplicación como lecturas anteriores o realizadas en otros soportes.
 
-## 2. Ficha independiente del archivo
+**Estadísticas e historial son secciones independientes y relacionadas.** Las estadísticas resumen y analizan la actividad; el historial presenta cronológicamente los acontecimientos y experiencias de lectura.
 
-Una ficha representa el libro como obra dentro de la biblioteca personal. Puede existir aunque el archivo PDF o EPUB no esté en el dispositivo.
+## 2. Libro, ficha y archivo
 
-La procedencia podrá indicar libro físico, Wattpad, PDF, EPUB u otra plataforma. No debe confundirse procedencia con formato de archivo: un libro físico no tiene un archivo digital local asociado, mientras que un archivo PDF puede eliminarse y conservarse la ficha.
+El libro representa la obra y conserva la información asociada. La ficha es un espacio de recopilación y presentación de esa información, no su propietaria exclusiva. El archivo digital es el documento concreto importado, inicialmente PDF o EPUB.
+
+La información del libro puede existir aunque el archivo PDF o EPUB no esté en el dispositivo. Eliminar el archivo no elimina la información del libro. Eliminar la ficha tampoco elimina la información que permanece asociada al libro; la ficha puede volver a generarse a partir de esos datos.
+
+La procedencia podrá indicar libro físico, Wattpad, PDF, EPUB u otra plataforma. No debe confundirse procedencia con formato de archivo.
 
 ## 3. Estados de lectura
 
@@ -32,7 +36,7 @@ La regla acordada para evitar registros falsos por pasar páginas rápidamente e
 
 La aplicación no debe asumir que hojear páginas equivale a leerlas.
 
-**Pendiente:** definir con precisión qué se considera una página leída en cada formato y cómo se comporta la regla con cambios de tamaño de letra en EPUB, saltos de página, reanudaciones y sesiones separadas.
+**Pendiente:** definir con precisión qué se considera una página leída en cada formato y cómo se comporta la regla con saltos, reanudaciones y sesiones separadas. Para EPUB también debe investigarse la paginación lógica estable solicitada.
 
 ## 5. Finalización
 
@@ -44,51 +48,72 @@ Se podrá añadir un libro leído antes de utilizar la aplicación o leído en o
 
 Las fechas podrán ser exactas o aproximadas, por ejemplo, solo el año cuando no se recuerde el día. No se deben inventar días para completar una racha histórica. Las estadísticas deben distinguir registros exactos de aproximados cuando esa diferencia afecte el cálculo.
 
-## 7. Ficha literaria
+## 7. Información del libro y ficha de recopilación
 
-La ficha incluirá:
+La información asociada al libro incluirá:
 - Título y autor.
 - Fecha de inicio y fecha de finalización, cuando existan.
-- Calificación de 1 a 10.
+- Calificación de 1 a 10, computable en estadísticas solo cuando el libro esté terminado.
 - Género predominante y, si se desea, géneros secundarios.
 - Frases destacadas guardadas durante la lectura, editables.
 - Sinopsis existente o introducida/editada manualmente.
-- Procedencia de la lectura.
+- Procedencia de cada experiencia de lectura.
 
-En la imagen exportada de la ficha, el título del libro debe aparecer como dato fijo y no editable. El autor también debe mostrarse como información identificativa.
+Las notas vinculadas a fragmentos no forman parte del MVP. Se reservan para una versión posterior.
 
 ## 8. Relecturas y conteo de libros
 
 Se utilizará el indicador **Relecturas** para registrar cuántas veces se ha vuelto a leer una obra.
 
-Reglas acordadas:
-- La primera lectura y las relecturas son eventos distintos asociados a la misma ficha.
-- Se conservarán las fechas de relectura y la fecha de la última vez que se leyó.
+Reglas aprobadas:
+- La primera lectura y las relecturas son experiencias/eventos distintos asociados a la misma obra.
+- Se conservarán las fechas de cada experiencia y la fecha de la última vez que se leyó.
 - Las relecturas podrán aparecer como estadística independiente.
-- Un mismo libro contará una sola vez en el total de libros únicos terminados, aunque se haya leído muchas veces.
+- Una obra cuenta una sola vez en el total de libros únicos terminados, aunque se haya leído muchas veces.
+- Una relectura incompleta no cuenta como lectura terminada.
 
-Ejemplo: 20 libros únicos terminados y 7 relecturas deben seguir representando 20 libros únicos, no 27.
+Ejemplo: 20 libros únicos terminados y 7 relecturas completadas siguen representando 20 libros únicos terminados; las relecturas se muestran aparte.
 
-**Pendiente:** definir el tratamiento de relecturas incompletas, relecturas pausadas y separación de métricas por primera lectura y relectura.
+## 9. Estadísticas: reglas aprobadas
 
-## 9. Estadísticas
+Se contemplan vistas mensuales y anuales, rachas y análisis de preferencias, géneros, autores y valoraciones.
 
-Se contemplan vistas mensuales y anuales, rachas y análisis de preferencias, géneros y autores. También se podrán consultar valoraciones y tendencias personales.
+| Métrica | Regla aprobada |
+|---|---|
+| Libros terminados por período | Se agrupan según la fecha de finalización. |
+| Libros únicos terminados | Cada obra se cuenta una sola vez, aunque tenga varias lecturas. |
+| Relecturas | Se muestran aparte; las incompletas no cuentan como lecturas terminadas. |
+| Rachas | Se puede registrar actividad lectora fuera de la aplicación, por ejemplo leyendo en físico o en Wattpad, para mantener la racha. |
+| Valoración | Solo se incluyen libros terminados en los cálculos de valoración. |
+| Géneros | Cada libro se cuenta una sola vez; los géneros secundarios no deben multiplicar el conteo. |
+| Duración de lectura | Días naturales transcurridos entre fecha de inicio y fecha de finalización; no equivale al tiempo efectivo leyendo. |
 
-Las fichas literarias y las estadísticas podrán compartirse como imágenes. La exportación debe permitir guardar el resultado en la galería para compartirlo mediante otras aplicaciones.
+### 9.1 Detalles aún por especificar
 
-No se han definido todas las fórmulas, límites de período, criterios de racha ni tratamiento de fechas aproximadas. No se debe mostrar precisión falsa cuando los datos históricos sean incompletos.
+Las reglas semánticas anteriores están aprobadas, pero faltan decisiones de cálculo y presentación:
+- Cómo registrar y validar la actividad diaria externa que mantiene una racha.
+- Qué ocurre con una racha cuando hay días sin actividad y cómo se muestran zonas horarias/cambio de fecha.
+- Cómo computar duraciones cuando las fechas son aproximadas o incompletas.
+- Cómo tratar una obra con más de un género al presentar porcentajes o distribuciones, manteniendo el conteo de cada libro una sola vez.
+- Cómo tratar una relectura completada en el total de libros terminados por período: se mantiene separada del conteo de obras únicas.
+- Cómo mostrar períodos sin datos y evitar precisión falsa.
 
-## 10. Papelera y eliminación
+## 10. Historial
 
-La papelera distinguirá:
-- Eliminar un archivo digital y conservar la ficha.
-- Eliminar la ficha del libro.
+El historial será una sección independiente de estadísticas. Presentará cronológicamente las experiencias y acontecimientos asociados a los libros, incluyendo primeras lecturas, relecturas, inicios, pausas, abandonos y finalizaciones, según los datos registrados.
 
-Cuando solo se elimine el archivo, las notas, frases, progreso, estadísticas e historial asociados a la ficha deben permanecer.
+El historial conserva el detalle de los registros; las estadísticas calculan resúmenes a partir de ellos. Los cambios de estado y los eventos de lectura no deben confundirse con el conteo de libros únicos.
 
-La eliminación de una ficha y el tratamiento de sus elementos relacionados siguen pendientes de una regla detallada. Los elementos enviados a papelera serán recuperables durante 30 días.
+## 11. Eliminación y papelera
 
-## 11. Exportación
+La aplicación distinguirá:
+- Eliminar un archivo digital y conservar la información asociada al libro.
+- Eliminar la ficha de recopilación sin eliminar la información que permanece asociada al libro.
 
-Las fichas literarias y las estadísticas se podrán exportar como imágenes a la galería. Quedan pendientes los tamaños, las plantillas, los campos opcionales y los formatos de imagen.
+Las frases, fechas, experiencias de lectura, relecturas y demás información asociada a la obra no deben desaparecer por eliminar la ficha. La ficha podrá volver a generarse. La eliminación de archivo y ficha son operaciones independientes.
+
+Los elementos enviados a papelera serán recuperables durante 30 días. Los detalles de restauración y expiración se especificarán en los requisitos de datos.
+
+## 12. Exportación
+
+Las fichas literarias y las estadísticas se podrán exportar como imágenes a la galería y compartir mediante otras aplicaciones. Quedan pendientes los tamaños, las plantillas, los campos opcionales y los formatos de imagen.
