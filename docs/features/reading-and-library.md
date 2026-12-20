@@ -2,19 +2,19 @@
 
 ## 1. Objetivo
 
-La biblioteca y el lector son el núcleo de la primera etapa. Deben permitir incorporar libros desde el dispositivo, encontrarlos fácilmente y leerlos con controles adecuados al formato.
+La biblioteca y el lector son el núcleo del MVP. Deben permitir incorporar libros desde el dispositivo, encontrarlos fácilmente y leerlos con controles adecuados al formato.
 
 ## 2. Biblioteca
 
 ### 2.1 Importación
 - Formatos iniciales: PDF y EPUB.
 - Los libros se importan desde archivos disponibles en el dispositivo.
-- Una ficha de libro puede existir aunque el archivo no esté importado o deje de estar disponible.
+- La información del libro puede existir aunque el archivo no esté importado o deje de estar disponible.
 
 ### 2.2 Información
-La ficha puede conservar título, autor, género y otros metadatos útiles. No se exigirán ISBN, editorial ni año en el alcance acordado.
+La información asociada al libro puede conservar título, autor, género y otros metadatos útiles. No se exigirán ISBN, editorial ni año en el alcance acordado.
 
-La información bibliográfica y la referencia al archivo digital son conceptos distintos. Véase [Conceptos y relaciones de datos](../architecture/product-data-concepts.md).
+El libro, la ficha de recopilación y el archivo digital son conceptos distintos. La ficha presenta de forma organizada la información del libro; no es la propietaria exclusiva de esa información. Eliminar la ficha no elimina los datos que siguen asociados al libro. Eliminar el archivo tampoco elimina esos datos.
 
 ### 2.3 Búsqueda y ordenación
 - Buscar por título o autor.
@@ -24,8 +24,6 @@ La información bibliográfica y la referencia al archivo digital son conceptos 
 ### 2.4 Estanterías y listas
 Está aprobada la existencia de una biblioteca. La organización definitiva en estanterías, filtros automáticos y listas personalizadas sigue pendiente.
 
-Como propuesta se ha considerado una biblioteca general con filtros por estado y listas personales. No debe tratarse como diseño aprobado hasta confirmación.
-
 ## 3. Experiencia del lector
 
 ### 3.1 Diferencias entre formatos
@@ -33,11 +31,15 @@ Como propuesta se ha considerado una biblioteca general con filtros por estado y
 **EPUB**
 - El texto puede redistribuirse según tamaño de letra y preferencias visuales.
 - El ajuste de tamaño de letra tiene especial relevancia.
+- Se desea una paginación lógica que no cambie su identidad al modificar el tamaño de letra, siguiendo como referencia la experiencia de UB Reader.
+- Los EPUB pueden incluir referencias a páginas originales, pero no debe suponerse que todos las contienen. Cuando no existan, se deberá evaluar técnicamente una paginación virtual estable.
 
 **PDF**
 - Conserva una disposición fija de página.
 - Debe permitir desplazamiento vertical u horizontal, útil también para documentos con viñetas o páginas apaisadas.
 - No se debe prometer que cambiar el tamaño de letra funcione como en EPUB.
+
+La solución de paginación EPUB requiere investigación y pruebas de concepto en el Sprint 1. No se debe afirmar que siempre se podrán recuperar las páginas originales del libro cuando el archivo no incluya esa información.
 
 ### 3.2 Navegación y rendimiento
 
@@ -49,23 +51,24 @@ El lector no debe cargar obligatoriamente un número fijo de páginas por adelan
 
 La estrategia concreta de caché y memoria será una decisión técnica posterior.
 
-### 3.3 Controles
+### 3.3 Controles del MVP
 - Ajustar tamaño de letra cuando el formato lo permita.
-- Elegir una animación de paso de página.
 - Utilizar desplazamiento vertical u horizontal en PDF.
-- Activar lectura en voz alta cuando el dispositivo lo permita.
+- Guardar y recuperar la posición de lectura.
+- Utilizar frases destacadas, resaltados personalizados y marcadores.
 
-La disponibilidad de voces y su funcionamiento offline dependen del motor TTS de Android y de las voces instaladas. No se garantiza una voz offline universal.
+La lectura en voz alta (TTS), las animaciones configurables de cambio de página y las notas vinculadas a fragmentos quedan fuera del MVP y se reservan para una versión posterior.
 
 ## 4. Selección de texto
 
-Al seleccionar texto se contempla un menú contextual con estas acciones:
-- **Guardar frase:** conservar el fragmento asociado al libro y a su ubicación.
-- **Resaltar:** aplicar un color de resaltado.
-- **Añadir nota:** vincular una anotación al fragmento.
+Al seleccionar texto se contemplan estas acciones en el MVP:
+- **Guardar frase:** conservar el fragmento asociado al libro y, cuando sea posible, a su ubicación.
+- **Resaltar:** aplicar un color de resaltado configurable y con nombre.
 - **Copiar:** copiar el texto al portapapeles.
 
-Los colores de resaltado serán configurables y podrán tener nombres definidos por la persona. Las frases guardadas podrán editarse desde la ficha literaria. Debe conservarse, cuando el formato lo permita, la referencia al documento y a la posición de origen.
+**Añadir nota vinculada al fragmento** no forma parte del MVP. Se reserva para una versión posterior.
+
+Las frases guardadas podrán editarse desde el espacio de información del libro. Debe conservarse, cuando el formato lo permita, la referencia al documento y a la posición de origen.
 
 ## 5. Marcadores y progreso
 
@@ -77,18 +80,19 @@ La interfaz debe evitar confundir el marcador de posición actual con marcadores
 
 ## 6. OCR y documentos escaneados
 
-El reconocimiento óptico de caracteres (OCR) no forma parte de la primera versión. Una página que sea solo una imagen no garantiza selección de texto.
-
-Cuando el archivo permita seleccionar texto, se podrá utilizar el menú contextual. En otro caso, la persona podrá escribir manualmente una nota o transcripción propia. La incorporación futura de OCR requerirá una decisión de alcance y evaluación de coste.
+El reconocimiento óptico de caracteres (OCR) no forma parte del MVP. Una página que sea solo una imagen no garantiza selección de texto.
 
 ## 7. Relación con estadísticas
 
-Pasar páginas no debe considerarse por sí solo evidencia de lectura. La regla para iniciar el registro se especifica en [Estadísticas y diario](reading-statistics.md).
+Pasar páginas no debe considerarse por sí solo evidencia de lectura. La regla para iniciar el registro se especifica en [Estadísticas e historial](reading-statistics.md).
 
-## 8. Fuera de alcance o pendiente
+## 8. Fuera del MVP o pendiente
 
-- OCR integrado: fuera de alcance de la primera versión.
+- OCR integrado para PDF escaneados: fuera del MVP.
+- Notas vinculadas a fragmentos: versión posterior.
+- Lectura en voz alta (TTS): versión posterior.
+- Animaciones configurables de cambio de página: versión posterior.
 - Organización final de estanterías y listas: pendiente.
 - Compatibilidad detallada con variantes de PDF y EPUB: pendiente de pruebas técnicas.
-- Gestor de voces TTS y controles avanzados: pendiente.
+- Paginación EPUB estable/original: requiere investigación y prueba técnica.
 - Sincronización entre dispositivos: no definida y no asumida.
